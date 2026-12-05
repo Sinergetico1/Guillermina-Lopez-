@@ -9,9 +9,9 @@ OK   5_cuadro_presente_ausente frame 132: 80% blanco, dif. vs cuadro 0.2; frame 
 OK   5_texto 2 líneas, centro x 536 (536), línea más ancha 770px
 OK   5_ocr OCR «Cómo usar tu VOZ para VENDER más» vs «Cómo usar tu VOZ para VENDER más»: similitud sin acentos 1.000 (Tesseract confunde acentos en mayúsculas; la exactitud letra por letra la da la comparación de píxeles)
 OK   5_pixeles_vs_frase_aprobada diferencia media vs PNG de la frase aprobada (con acentos) = 0.23/255
-FALLA 6_loudness integrado -14.8 LUFS (ffmpeg) / -14.9 (pyloudnorm); true peak -2.4 dBTP
-OK   6_tramos Guille -14.8 LUFS, arriba -14.8 LUFS, diferencia 0.07 LU
-OK   6_transcripcion_tramos antes: «No saben cómo me impactó este vídeo.» | después: «Todo al final se deduce a una sola palabra, la negociación.  Dicen que la mejor negociació…to más alto para emocionar a la persona.»
+OK   6_loudness integrado -14.0 LUFS (ffmpeg) / -14.0 (pyloudnorm); true peak -2.1 dBTP
+OK   6_tramos Guille -14.0 LUFS, arriba -14.0 LUFS, diferencia 0.02 LU
+OK   6_transcripcion_tramos antes: «no saben cómo me impactó este vídeo.» | después: «Todo al final se deduce a una sola palabra, la negociación.  Dicen que la mejor negociació…to más alto para emocionar a la persona.»
 OK   7_cara_guille centro x 46.0%, y 33.7% (336px), ancho 241px (n=81)
 OK   8_sin_extras sin música/SFX/zoom/transiciones/textos extra: el filtro solo hace trim, escala fija, recorte fijo, tpad, vstack y overlay del cuadro
-HAY FALLAS
+TODO OK

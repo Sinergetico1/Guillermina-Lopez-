@@ -44,15 +44,15 @@
   "ok": true
  },
  "6_loudness": {
-  "valor": "integrado -14.8 LUFS (ffmpeg) / -14.9 (pyloudnorm); true peak -2.4 dBTP",
-  "ok": false
+  "valor": "integrado -14.0 LUFS (ffmpeg) / -14.0 (pyloudnorm); true peak -2.1 dBTP",
+  "ok": true
  },
  "6_tramos": {
-  "valor": "Guille -14.8 LUFS, arriba -14.8 LUFS, diferencia 0.07 LU",
+  "valor": "Guille -14.0 LUFS, arriba -14.0 LUFS, diferencia 0.02 LU",
   "ok": true
  },
  "6_transcripcion_tramos": {
-  "valor": "antes: «No saben cómo me impactó este vídeo.» | después: «Todo al final se deduce a una sola palabra, la negociación.  Dicen que la mejor negociació…to más alto para emocionar a la persona.»",
+  "valor": "antes: «no saben cómo me impactó este vídeo.» | después: «Todo al final se deduce a una sola palabra, la negociación.  Dicen que la mejor negociació…to más alto para emocionar a la persona.»",
   "ok": true
  },
  "7_cara_guille": {
