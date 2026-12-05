@@ -1,0 +1,17 @@
+OK   1_formato 1080x1920 30/1 h264 yuv420p aac 48000Hz 2ch
+OK   1_duracion 1463 frames = 48.767s (esperado 48.783s)
+OK   2_sin_barras_negras luma máxima a lo largo del video de cada borde (arr: sup/inf/izq/der, abj: sup/inf/izq/der) = [162, 162, 151, 208, 215, 55, 176, 130]; mínimo en frames clave 54.2 (bajo 8 solo si el propio clip es oscuro en ese momento)
+OK   2_sin_separador desv. estándar fila 921 = 48.8 (no es una línea uniforme)
+OK   3_congelado máx diff frames 0..132 = 0.018; diff media en los 10 frames desde 133 = 1.944 (mín 0.014, máx 3.483; con fuentes de 25 fps 1 de cada 5 frames se repite)
+OK   4_T_DESCONGELA descongela en frame 133 = 4.433s; fin acústico 3.15s + 1.27 = 4.420s; voz empieza en 0.00s
+OK   5_cuadro_posicion caja x 26–1047, y 682–905
+OK   5_cuadro_presente_ausente frame 132: 76% blanco, dif. vs cuadro 0.3; frame 133: 0% blanco, dif. vs cuadro 144.9
+OK   5_texto 2 líneas, centro x 536 (536), línea más ancha 943px
+OK   5_ocr OCR «Cuál es la mejor EDAD para EMPRENDER?» vs «Cuál es la mejor EDAD para EMPRENDER?»: similitud sin acentos 1.000 (Tesseract confunde acentos en mayúsculas; la exactitud letra por letra la da la comparación de píxeles)
+OK   5_pixeles_vs_frase_aprobada diferencia media vs PNG de la frase aprobada (con acentos) = 0.28/255
+OK   6_loudness integrado -14.2 LUFS (ffmpeg) / -14.2 (pyloudnorm); true peak -1.3 dBTP
+OK   6_tramos Guille -15.1 LUFS, arriba -14.1 LUFS, diferencia 0.97 LU
+OK   6_transcripcion_tramos antes: «Ya conocían esto, yo me quedé impresionada.» | después: «¿Sabes quiénes son estadísticamente los mejores emprendedores del mundo?  Te va a sorprend… ya sabes y tú llevas años acumulándolo.»
+OK   7_cara_guille centro x 47.0%, y 34.1% (340px), ancho 178px (n=98)
+OK   8_sin_extras sin música/SFX/zoom/transiciones/textos extra: el filtro solo hace trim, escala fija, recorte fijo, tpad, vstack y overlay del cuadro
+TODO OK
