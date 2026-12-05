@@ -8,15 +8,15 @@
   "ok": true
  },
  "2_sin_barras_negras": {
-  "valor": "luma máxima a lo largo del video de cada borde (arr: sup/inf/izq/der, abj: sup/inf/izq/der) = [217, 175, 253, 114, 161, 141, 189, 129]; mínimo en frames clave 90.8 (bajo 8 solo si el propio clip es oscuro en ese momento)",
+  "valor": "luma máxima a lo largo del video de cada borde (arr: sup/inf/izq/der, abj: sup/inf/izq/der) = [217, 175, 253, 114, 155, 129, 190, 128]; mínimo en frames clave 90.8 (bajo 8 solo si el propio clip es oscuro en ese momento)",
   "ok": true
  },
  "2_sin_separador": {
-  "valor": "desv. estándar fila 921 = 60.4 (no es una línea uniforme)",
+  "valor": "desv. estándar fila 921 = 60.1 (no es una línea uniforme)",
   "ok": true
  },
  "3_congelado": {
-  "valor": "máx diff frames 0..135 = 0.021; diff media en los 10 frames desde 136 = 4.510 (mín 0.009, máx 6.027; con fuentes de 25 fps 1 de cada 5 frames se repite)",
+  "valor": "máx diff frames 0..135 = 0.022; diff media en los 10 frames desde 136 = 4.510 (mín 0.008, máx 6.027; con fuentes de 25 fps 1 de cada 5 frames se repite)",
   "ok": true
  },
  "4_T_DESCONGELA": {
@@ -56,8 +56,8 @@
   "ok": true
  },
  "7_cara_guille": {
-  "valor": "centro x 53.1%, y 30.7% (307px), ancho 286px (n=66)",
-  "ok": false
+  "valor": "centro x 50.2%, y 30.9% (308px), ancho 309px (n=59)",
+  "ok": true
  },
  "8_sin_extras": {
   "valor": "sin música/SFX/zoom/transiciones/textos extra: el filtro solo hace trim, escala fija, recorte fijo, tpad, vstack y overlay del cuadro",
