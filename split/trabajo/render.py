@@ -1,0 +1,68 @@
+"""Render del split a partir de params.json.
+uso: python render.py params.json [--preview T salida.png]"""
+import sys, json, subprocess, os, tempfile, numpy as np, soundfile as sf, pyloudnorm as pyln
+from cuadro import render as cuadro
+FPS = 30
+P = json.load(open(sys.argv[1])); D = os.path.dirname(os.path.abspath(sys.argv[1]))
+ab, ar = P["abajo"], P["arriba"]
+N = round(P["T_DESCONGELA"]*FPS)                 # frames congelados
+dur_ar = P["fin_arriba"] - ar["inicio"]          # tramo usado de arriba (incluye +0.11)
+NT = round((P["T_DESCONGELA"] + dur_ar)*FPS)     # frames totales
+T = NT / FPS
+png = os.path.join(D, "cuadro.png"); info = cuadro(P["frase"], png)
+
+def vfilt():
+    ca, cb = ar["crop"], ab["crop"]
+    return (f"[0:v]trim=start={ab['inicio']},setpts=PTS-STARTPTS,fps={FPS},"
+            f"scale={cb['sw']}:{cb['sh']}:flags=lanczos,crop=1080:998:{cb['x']}:{cb['y']},setsar=1[b];"
+            f"[1:v]trim=start={ar['inicio']},setpts=PTS-STARTPTS,fps={FPS},"
+            f"scale={ca['sw']}:{ca['sh']}:flags=lanczos,crop=1080:922:{ca['x']}:{ca['y']},setsar=1,"
+            f"tpad=start={N}:start_mode=clone[a];"
+            f"[a][b]vstack=inputs=2[s];[s][2:v]overlay=0:0:enable='lt(n,{N})',"
+            f"trim=end_frame={NT},format=yuv420p[v]")
+
+inputs = ["-i", ab["file"], "-i", ar["file"], "-loop", "1", "-framerate", str(FPS), "-i", png]
+
+if len(sys.argv) > 2 and sys.argv[2] == "--preview":
+    t = float(sys.argv[3]); n = round(t*FPS)
+    subprocess.run(["ffmpeg","-v","error","-y",*inputs,"-filter_complex",
+                    vfilt().replace("format=yuv420p[v]", f"select=eq(n\\,{n})[v]"),
+                    "-map","[v]","-frames:v","1",sys.argv[4]], check=True)
+    sys.exit()
+
+# ---------- audio ----------
+SR = 48000
+def leer(f, t0, d):
+    tmp = tempfile.mktemp(suffix=".wav")
+    subprocess.run(["ffmpeg","-v","error","-y","-ss",str(t0),"-i",f,"-t",str(d),"-vn","-ac","2","-ar",str(SR),tmp], check=True)
+    a,_ = sf.read(tmp); os.remove(tmp); return a
+T_D = N / FPS
+g = leer(ab["file"], ab["inicio"], T_D)
+u = leer(ar["file"], ar["inicio"], T - T_D)
+g = np.pad(g, ((0, max(0, round(T_D*SR)-len(g))), (0,0)))[:round(T_D*SR)]
+u = np.pad(u, ((0, max(0, round((T-T_D)*SR)-len(u))), (0,0)))[:round((T-T_D)*SR)]
+meter = pyln.Meter(SR); OBJ = P.get("lufs", -14.0)
+lg, lu = meter.integrated_loudness(g), meter.integrated_loudness(u)
+g *= 10**((OBJ-lg)/20); u *= 10**((OBJ-lu)/20)
+f = int(0.010*SR)                                   # micro-fundido de 10 ms en el corte
+g[-f:] *= np.linspace(1, 0, f)[:, None]; u[:f] *= np.linspace(0, 1, f)[:, None]
+mix = np.concatenate([g, u])
+# true peak (sobremuestreo x4); si pasa de -1 dBTP se baja la ganancia global en lo necesario
+from scipy.signal import resample_poly
+tp = 20*np.log10(np.abs(resample_poly(mix, 4, 1, axis=0)).max()+1e-12)
+if tp > -1.2:
+    # limitador suave por picos: ganancia por muestra con ataque/relevo de 5/80 ms
+    thr = 10**(-1.5/20); env = np.abs(resample_poly(mix, 4, 1, axis=0)).max(1).reshape(-1, 4).max(1)
+    gain = np.minimum(1, thr/np.maximum(env, 1e-9))
+    from scipy.ndimage import minimum_filter1d, uniform_filter1d
+    gain = uniform_filter1d(minimum_filter1d(gain, int(0.005*SR)*2+1), int(0.005*SR)*2+1)
+    mix *= gain[:, None]
+wav = os.path.join(D, "audio.wav"); sf.write(wav, mix, SR, subtype="FLOAT")
+out = P["salida"]
+subprocess.run(["ffmpeg","-v","error","-y",*inputs,"-i",wav,"-filter_complex",vfilt(),
+                "-map","[v]","-map","3:a","-r",str(FPS),"-c:v","libx264","-crf","18","-preset","medium",
+                "-pix_fmt","yuv420p","-c:a","aac","-b:a","192k","-ar","48000","-ac","2",
+                "-t",f"{T:.6f}","-movflags","+faststart",out], check=True)
+json.dump(dict(cuadro=info, N_congelado=N, N_total=NT, LUFS_guille_orig=lg, LUFS_arriba_orig=lu, tp_premix=tp),
+          open(os.path.join(D, "render_info.json"), "w"), indent=1)
+print("ok", out)

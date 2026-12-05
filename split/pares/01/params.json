@@ -1,0 +1,12 @@
+{
+ "nombre": "yokoi_limpieza",
+ "abajo": {"file": "/tmp/claude-0/s/307548224129/scratchpad/abajo/IMG_0783_17oTJZ0H5tZQvt2sRrS5WLiW5rWd-iXhO.MOV", "inicio": 0.95,
+           "crop": {"sw": 1080, "sh": 1920, "x": 0, "y": 752}},
+ "arriba": {"file": "/tmp/claude-0/s/307548224129/scratchpad/arriba/A01.mp4", "inicio": 0.0,
+            "crop": {"sw": 1080, "sh": 1920, "x": 0, "y": 116}},
+ "T_FIN_FRASE": 3.30,
+ "T_DESCONGELA": 4.5667,
+ "frase": "Por qué LIMPIAR te hace|más PRÓSPERO?",
+ "fin_arriba": 22.27,
+ "salida": "/home/user/Guillermina-Lopez-/split/salida/split_yokoi_limpieza.mp4"
+}
