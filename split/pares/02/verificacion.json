@@ -1,0 +1,66 @@
+{
+ "1_formato": {
+  "valor": "1080x1920 30/1 h264 yuv420p aac 48000Hz 2ch",
+  "ok": true
+ },
+ "1_duracion": {
+  "valor": "1420 frames = 47.333s (esperado 47.317s)",
+  "ok": true
+ },
+ "2_sin_barras_negras": {
+  "valor": "luma media mínima de filas/columnas de borde = 38.4",
+  "ok": true
+ },
+ "2_sin_separador": {
+  "valor": "desv. estándar fila 921 = 71.4 (no es una línea uniforme)",
+  "ok": true
+ },
+ "3_congelado": {
+  "valor": "máx diff frames 0..142 = 0.023; diff media en los 10 frames desde 143 = 2.103 (mín 0.018, máx 4.265; con fuentes de 25 fps 1 de cada 5 frames se repite)",
+  "ok": true
+ },
+ "4_T_DESCONGELA": {
+  "valor": "descongela en frame 143 = 4.767s; fin acústico 3.50s + 1.27 = 4.770s; voz empieza en 0.00s",
+  "ok": true
+ },
+ "5_cuadro_posicion": {
+  "valor": "caja x 26–1047, y 682–905",
+  "ok": true
+ },
+ "5_cuadro_presente_ausente": {
+  "valor": "frame 142: 77% blanco en la caja; frame 143: 3%",
+  "ok": true
+ },
+ "5_texto": {
+  "valor": "2 líneas, centro x 536 (536), línea más ancha 841px",
+  "ok": true
+ },
+ "5_ocr": {
+  "valor": "OCR «Por qué ARRIBA no hay COMPETENCIA?» vs «Por qué ARRIBA no hay COMPETENCIA?» (Tesseract no lee acentos en mayúscula; se comparan sin ellos)",
+  "ok": true
+ },
+ "5_pixeles_vs_frase_aprobada": {
+  "valor": "diferencia media vs PNG de la frase aprobada (con acentos) = 0.25/255",
+  "ok": true
+ },
+ "6_loudness": {
+  "valor": "integrado -14.1 LUFS (ffmpeg) / -14.1 (pyloudnorm); true peak -1.4 dBTP",
+  "ok": true
+ },
+ "6_tramos": {
+  "valor": "Guille -14.8 LUFS, arriba -14.1 LUFS, diferencia 0.69 LU",
+  "ok": true
+ },
+ "6_transcripcion_tramos": {
+  "valor": "antes: «¿ya escucharon esta reflexión? está buenísima» | después: «La competencia ocurre abajo, porque arriba la gente colabora.  Fíjate en quién compite y e…es que no estás en el círculo  correcto.»",
+  "ok": true
+ },
+ "7_cara_guille": {
+  "valor": "centro x 48.0%, y 32.2% (322px), ancho 212px (n=95)",
+  "ok": true
+ },
+ "8_sin_extras": {
+  "valor": "sin música/SFX/zoom/transiciones/textos extra: el filtro solo hace trim, escala fija, recorte fijo, tpad, vstack y overlay del cuadro",
+  "ok": true
+ }
+}
