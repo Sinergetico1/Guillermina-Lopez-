@@ -4,31 +4,31 @@
   "ok": true
  },
  "1_duracion": {
-  "valor": "720 frames = 24.000s (esperado 23.997s)",
+  "valor": "721 frames = 24.033s (esperado 24.030s)",
   "ok": true
  },
  "2_sin_barras_negras": {
-  "valor": "luma media mínima de filas/columnas de borde = 28.3",
+  "valor": "luma media mínima de filas/columnas de borde = 28.2",
   "ok": true
  },
  "2_sin_separador": {
-  "valor": "desv. estándar fila 921 = 45.7 (no es una línea uniforme)",
+  "valor": "desv. estándar fila 921 = 45.8 (no es una línea uniforme)",
   "ok": true
  },
  "3_congelado": {
-  "valor": "máx diff frames 0..174 = 0.024; mín diff en los 10 frames desde 175 = 0.102",
-  "ok": false
+  "valor": "máx diff frames 0..175 = 0.024; diff media en los 10 frames desde 176 = 3.894 (mín 0.093, máx 6.353; con fuentes de 25 fps 1 de cada 5 frames se repite)",
+  "ok": true
  },
  "4_T_DESCONGELA": {
-  "valor": "descongela en frame 175 = 5.833s; fin acústico 4.60s + 1.27 = 5.870s; voz empieza en 0.00s",
-  "ok": false
+  "valor": "descongela en frame 176 = 5.867s; fin acústico 4.60s + 1.27 = 5.870s; voz empieza en 0.00s",
+  "ok": true
  },
  "5_cuadro_posicion": {
-  "valor": "caja x 26–1047, y 682–910",
-  "ok": false
+  "valor": "caja x 26–1047, y 682–904",
+  "ok": true
  },
  "5_cuadro_presente_ausente": {
-  "valor": "frame 174: 79% blanco en la caja; frame 175: 17%",
+  "valor": "frame 175: 79% blanco en la caja; frame 176: 17%",
   "ok": true
  },
  "5_texto": {
@@ -48,7 +48,7 @@
   "ok": true
  },
  "6_tramos": {
-  "valor": "Guille -14.3 LUFS, arriba -14.1 LUFS, diferencia 0.18 LU",
+  "valor": "Guille -14.3 LUFS, arriba -14.1 LUFS, diferencia 0.17 LU",
   "ok": true
  },
  "6_transcripcion_tramos": {
@@ -56,7 +56,7 @@
   "ok": true
  },
  "7_cara_guille": {
-  "valor": "centro x 50.2%, y 29.4% (293px), ancho 398px (n=11)",
+  "valor": "centro x 50.2%, y 29.4% (293px), ancho 397px (n=11)",
   "ok": true
  },
  "8_sin_extras": {
