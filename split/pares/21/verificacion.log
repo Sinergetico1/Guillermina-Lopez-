@@ -1,0 +1,17 @@
+OK   1_formato 1080x1920 30/1 h264 yuv420p aac 48000Hz 2ch
+OK   1_duracion 1286 frames = 42.867s (esperado 42.863s)
+OK   2_sin_barras_negras luma máxima a lo largo del video de cada borde (arr: sup/inf/izq/der, abj: sup/inf/izq/der) = [252, 252, 253, 252, 216, 139, 118, 121]; mínimo en frames clave 25.5 (bajo 8 solo si el propio clip es oscuro en ese momento)
+OK   2_sin_separador desv. estándar fila 921 = 78.5 (no es una línea uniforme)
+OK   3_congelado máx diff frames 0..141 = 0.017; diff media en los 10 frames desde 142 = 33.487 (mín 0.004, máx 154.273; con fuentes de 25 fps 1 de cada 5 frames se repite)
+FALLA 4_T_DESCONGELA descongela en frame 143 = 4.767s; fin acústico 3.45s + 1.27 = 4.720s; voz empieza en 0.00s
+OK   5_cuadro_posicion caja x 27–1047, y 682–904
+OK   5_cuadro_presente_ausente frame 141: 78% blanco, dif. vs cuadro 0.2; frame 142: 1% blanco, dif. vs cuadro 141.1
+OK   5_texto 2 líneas, centro x 538 (536), línea más ancha 923px
+OK   5_ocr OCR «El CIERRE más PODEROSO en ventas» vs «El CIERRE más PODEROSO en ventas»: similitud sin acentos 1.000 (Tesseract confunde acentos en mayúsculas; la exactitud letra por letra la da la comparación de píxeles)
+OK   5_pixeles_vs_frase_aprobada diferencia media vs PNG de la frase aprobada (con acentos) = 0.24/255
+OK   6_loudness integrado -14.0 LUFS (ffmpeg) / -14.1 (pyloudnorm); true peak -1.9 dBTP
+OK   6_tramos Guille -14.0 LUFS, arriba -14.0 LUFS, diferencia 0.03 LU
+OK   6_transcripcion_tramos antes: «Me acabo de encontrar con algo que tienen que ver.» | después: «Y el más poderoso de mis cierres que ha cambiado muchas veces  y que se usa mucho en trans…je venir  y la gente levanta la guardia.»
+OK   7_cara_guille centro x 46.0%, y 33.6% (335px), ancho 330px (n=85)
+OK   8_sin_extras sin música/SFX/zoom/transiciones/textos extra: el filtro solo hace trim, escala fija, recorte fijo, tpad, vstack y overlay del cuadro
+HAY FALLAS

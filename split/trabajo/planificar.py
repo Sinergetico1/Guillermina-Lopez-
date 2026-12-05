@@ -37,6 +37,17 @@ def primer_frame_bueno(f):
         if m > 25 and l > 0.6*medlap: return i/fps
     return 0.0
 
+def saltar_repetidos(f, t):
+    """Si el tramo empieza con frames repetidos (fuente con frames duplicados), empezar en el último
+    de ellos para que el primer frame reproducido ya cambie respecto al congelado."""
+    cap = cv2.VideoCapture(f); fps = cap.get(cv2.CAP_PROP_FPS); i0 = int(round(t*fps))
+    cap.set(cv2.CAP_PROP_POS_FRAMES, i0); ok, prev = cap.read(); k = 0
+    while ok and k < 5:
+        ok, fr = cap.read()
+        if not ok or np.abs(fr.astype(np.float32)-prev.astype(np.float32)).mean() > 0.3: break
+        prev = fr; k += 1
+    return (i0 + k)/fps
+
 def crop_abajo(a):
     cx, cy = a["cx"], a["cy"]; s = 1.0
     while True:
@@ -83,6 +94,7 @@ for p in json.load(open(plan)):
     elif "inicio_txt" in p: ini_a = max(0, buscar(W, p["inicio_txt"], ultimo=False)[0] - 0.10)
     else: ini_a = 0.0
     ini_a = round(ini_a*FPS)/FPS
+    ini_a = saltar_repetidos(far, ini_a)
     fin_palabra = buscar(W, p["fin_txt"], desde=ini_a)[1]
     fin_ar = round(fin_palabra + 0.11, 3)
     total = t_desc + fin_ar - ini_a
