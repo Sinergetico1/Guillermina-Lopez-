@@ -8,7 +8,7 @@
   "ok": true
  },
  "2_sin_barras_negras": {
-  "valor": "luma media mínima de filas/columnas de borde = 28.2",
+  "valor": "luma máxima a lo largo del video de cada borde (arr: sup/inf/izq/der, abj: sup/inf/izq/der) = [126, 173, 199, 162, 88, 191, 162, 53]; mínimo en frames clave 28.2 (bajo 8 solo si el propio clip es oscuro en ese momento)",
   "ok": true
  },
  "2_sin_separador": {
@@ -28,7 +28,7 @@
   "ok": true
  },
  "5_cuadro_presente_ausente": {
-  "valor": "frame 175: 79% blanco en la caja; frame 176: 17%",
+  "valor": "frame 175: 79% blanco, dif. vs cuadro 0.2; frame 176: 17% blanco, dif. vs cuadro 112.8",
   "ok": true
  },
  "5_texto": {
@@ -36,7 +36,7 @@
   "ok": true
  },
  "5_ocr": {
-  "valor": "OCR «Por qué le tienes MIEDO a la DEUDA?» vs «Por qué le tienes MIEDO a la DEUDA?» (Tesseract no lee acentos en mayúscula; se comparan sin ellos)",
+  "valor": "OCR «Por qué le tienes MIEDO a la DEUDA?» vs «Por qué le tienes MIEDO a la DEUDA?»: similitud sin acentos 1.000 (Tesseract confunde acentos en mayúsculas; la exactitud letra por letra la da la comparación de píxeles)",
   "ok": true
  },
  "5_pixeles_vs_frase_aprobada": {

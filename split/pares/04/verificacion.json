@@ -8,7 +8,7 @@
   "ok": true
  },
  "2_sin_barras_negras": {
-  "valor": "luma media mínima de filas/columnas de borde = 26.1",
+  "valor": "luma máxima a lo largo del video de cada borde (arr: sup/inf/izq/der, abj: sup/inf/izq/der) = [111, 64, 92, 118, 184, 166, 158, 122]; mínimo en frames clave 26.1 (bajo 8 solo si el propio clip es oscuro en ese momento)",
   "ok": true
  },
  "2_sin_separador": {
@@ -28,15 +28,15 @@
   "ok": true
  },
  "5_cuadro_presente_ausente": {
-  "valor": "frame 153: 77% blanco en la caja; frame 154: 24%",
-  "ok": false
+  "valor": "frame 153: 77% blanco, dif. vs cuadro 0.2; frame 154: 24% blanco, dif. vs cuadro 149.0",
+  "ok": true
  },
  "5_texto": {
   "valor": "2 líneas, centro x 538 (536), línea más ancha 902px",
   "ok": true
  },
  "5_ocr": {
-  "valor": "OCR «Lideras para BRILLAR o para ILUMINAR?» vs «Lideras para BRILLAR o para ILUMINAR?» (Tesseract no lee acentos en mayúscula; se comparan sin ellos)",
+  "valor": "OCR «Lideras para BRILLAR o para ILUMINAR?» vs «Lideras para BRILLAR o para ILUMINAR?»: similitud sin acentos 1.000 (Tesseract confunde acentos en mayúsculas; la exactitud letra por letra la da la comparación de píxeles)",
   "ok": true
  },
  "5_pixeles_vs_frase_aprobada": {

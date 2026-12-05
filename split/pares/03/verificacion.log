@@ -1,13 +1,13 @@
 OK   1_formato 1080x1920 30/1 h264 yuv420p aac 48000Hz 2ch
 OK   1_duracion 721 frames = 24.033s (esperado 24.030s)
-OK   2_sin_barras_negras luma media mínima de filas/columnas de borde = 28.2
+OK   2_sin_barras_negras luma máxima a lo largo del video de cada borde (arr: sup/inf/izq/der, abj: sup/inf/izq/der) = [126, 173, 199, 162, 88, 191, 162, 53]; mínimo en frames clave 28.2 (bajo 8 solo si el propio clip es oscuro en ese momento)
 OK   2_sin_separador desv. estándar fila 921 = 45.8 (no es una línea uniforme)
 OK   3_congelado máx diff frames 0..175 = 0.024; diff media en los 10 frames desde 176 = 3.894 (mín 0.093, máx 6.353; con fuentes de 25 fps 1 de cada 5 frames se repite)
 OK   4_T_DESCONGELA descongela en frame 176 = 5.867s; fin acústico 4.60s + 1.27 = 5.870s; voz empieza en 0.00s
 OK   5_cuadro_posicion caja x 26–1047, y 682–904
-OK   5_cuadro_presente_ausente frame 175: 79% blanco en la caja; frame 176: 17%
+OK   5_cuadro_presente_ausente frame 175: 79% blanco, dif. vs cuadro 0.2; frame 176: 17% blanco, dif. vs cuadro 112.8
 OK   5_texto 2 líneas, centro x 536 (536), línea más ancha 830px
-OK   5_ocr OCR «Por qué le tienes MIEDO a la DEUDA?» vs «Por qué le tienes MIEDO a la DEUDA?» (Tesseract no lee acentos en mayúscula; se comparan sin ellos)
+OK   5_ocr OCR «Por qué le tienes MIEDO a la DEUDA?» vs «Por qué le tienes MIEDO a la DEUDA?»: similitud sin acentos 1.000 (Tesseract confunde acentos en mayúsculas; la exactitud letra por letra la da la comparación de píxeles)
 OK   5_pixeles_vs_frase_aprobada diferencia media vs PNG de la frase aprobada (con acentos) = 0.22/255
 OK   6_loudness integrado -14.2 LUFS (ffmpeg) / -14.3 (pyloudnorm); true peak -1.4 dBTP
 OK   6_tramos Guille -14.3 LUFS, arriba -14.1 LUFS, diferencia 0.17 LU

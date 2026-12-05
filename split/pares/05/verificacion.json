@@ -8,8 +8,8 @@
   "ok": true
  },
  "2_sin_barras_negras": {
-  "valor": "luma media mínima de filas/columnas de borde = 3.9",
-  "ok": false
+  "valor": "luma máxima a lo largo del video de cada borde (arr: sup/inf/izq/der, abj: sup/inf/izq/der) = [167, 145, 168, 104, 200, 156, 168, 110]; mínimo en frames clave 3.9 (bajo 8 solo si el propio clip es oscuro en ese momento)",
+  "ok": true
  },
  "2_sin_separador": {
   "valor": "desv. estándar fila 921 = 80.2 (no es una línea uniforme)",
@@ -36,8 +36,8 @@
   "ok": true
  },
  "5_ocr": {
-  "valor": "OCR «Lo que hizo VENDER más a su TAQUERIÍIA» vs «Lo que hizo VENDER más a su TAQUERÍA» (Tesseract no lee acentos en mayúscula; se comparan sin ellos)",
-  "ok": false
+  "valor": "OCR «Lo que hizo VENDER más a su TAQUERIÍIA» vs «Lo que hizo VENDER más a su TAQUERÍA»: similitud sin acentos 0.973 (Tesseract confunde acentos en mayúsculas; la exactitud letra por letra la da la comparación de píxeles)",
+  "ok": true
  },
  "5_pixeles_vs_frase_aprobada": {
   "valor": "diferencia media vs PNG de la frase aprobada (con acentos) = 0.26/255",

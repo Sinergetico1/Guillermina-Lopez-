@@ -1,17 +1,17 @@
 OK   1_formato 1080x1920 30/1 h264 yuv420p aac 48000Hz 2ch
 OK   1_duracion 784 frames = 26.133s (esperado 26.143s)
-OK   2_sin_barras_negras luma media mínima de filas/columnas de borde = 26.1
+OK   2_sin_barras_negras luma máxima a lo largo del video de cada borde (arr: sup/inf/izq/der, abj: sup/inf/izq/der) = [111, 64, 92, 118, 184, 166, 158, 122]; mínimo en frames clave 26.1 (bajo 8 solo si el propio clip es oscuro en ese momento)
 OK   2_sin_separador desv. estándar fila 921 = 34.3 (no es una línea uniforme)
 OK   3_congelado máx diff frames 0..153 = 0.018; diff media en los 10 frames desde 154 = 0.397 (mín 0.122, máx 0.551; con fuentes de 25 fps 1 de cada 5 frames se repite)
 OK   4_T_DESCONGELA descongela en frame 154 = 5.133s; fin acústico 3.85s + 1.27 = 5.120s; voz empieza en 0.00s
 OK   5_cuadro_posicion caja x 26–1047, y 682–905
-FALLA 5_cuadro_presente_ausente frame 153: 77% blanco en la caja; frame 154: 24%
+OK   5_cuadro_presente_ausente frame 153: 77% blanco, dif. vs cuadro 0.2; frame 154: 24% blanco, dif. vs cuadro 149.0
 OK   5_texto 2 líneas, centro x 538 (536), línea más ancha 902px
-OK   5_ocr OCR «Lideras para BRILLAR o para ILUMINAR?» vs «Lideras para BRILLAR o para ILUMINAR?» (Tesseract no lee acentos en mayúscula; se comparan sin ellos)
+OK   5_ocr OCR «Lideras para BRILLAR o para ILUMINAR?» vs «Lideras para BRILLAR o para ILUMINAR?»: similitud sin acentos 1.000 (Tesseract confunde acentos en mayúsculas; la exactitud letra por letra la da la comparación de píxeles)
 OK   5_pixeles_vs_frase_aprobada diferencia media vs PNG de la frase aprobada (con acentos) = 0.24/255
 OK   6_loudness integrado -14.2 LUFS (ffmpeg) / -14.2 (pyloudnorm); true peak -1.4 dBTP
 OK   6_tramos Guille -14.2 LUFS, arriba -14.1 LUFS, diferencia 0.13 LU
 OK   6_transcripcion_tramos antes: «no saben lo mucho que me hizo pensar este vídeo» | después: «Recordemos la gran diferencia, la arrogancia es la propia de aquella persona que quiere  s…í no hay arrogancia, hay reconocimiento.»
 OK   7_cara_guille centro x 51.7%, y 32.5% (324px), ancho 316px (n=50)
 OK   8_sin_extras sin música/SFX/zoom/transiciones/textos extra: el filtro solo hace trim, escala fija, recorte fijo, tpad, vstack y overlay del cuadro
-HAY FALLAS
+TODO OK

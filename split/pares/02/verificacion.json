@@ -8,7 +8,7 @@
   "ok": true
  },
  "2_sin_barras_negras": {
-  "valor": "luma media mínima de filas/columnas de borde = 38.4",
+  "valor": "luma máxima a lo largo del video de cada borde (arr: sup/inf/izq/der, abj: sup/inf/izq/der) = [79, 213, 91, 121, 179, 44, 142, 128]; mínimo en frames clave 38.4 (bajo 8 solo si el propio clip es oscuro en ese momento)",
   "ok": true
  },
  "2_sin_separador": {
@@ -28,7 +28,7 @@
   "ok": true
  },
  "5_cuadro_presente_ausente": {
-  "valor": "frame 142: 77% blanco en la caja; frame 143: 3%",
+  "valor": "frame 142: 77% blanco, dif. vs cuadro 0.3; frame 143: 3% blanco, dif. vs cuadro 155.3",
   "ok": true
  },
  "5_texto": {
@@ -36,7 +36,7 @@
   "ok": true
  },
  "5_ocr": {
-  "valor": "OCR «Por qué ARRIBA no hay COMPETENCIA?» vs «Por qué ARRIBA no hay COMPETENCIA?» (Tesseract no lee acentos en mayúscula; se comparan sin ellos)",
+  "valor": "OCR «Por qué ARRIBA no hay COMPETENCIA?» vs «Por qué ARRIBA no hay COMPETENCIA?»: similitud sin acentos 1.000 (Tesseract confunde acentos en mayúsculas; la exactitud letra por letra la da la comparación de píxeles)",
   "ok": true
  },
  "5_pixeles_vs_frase_aprobada": {

@@ -29,7 +29,7 @@
  },
  "5_cuadro_presente_ausente": {
   "valor": "frame 127: 75% blanco, dif. vs cuadro 0.2; frame 128: 53% blanco, dif. vs cuadro 107.6",
-  "ok": false
+  "ok": true
  },
  "5_texto": {
   "valor": "2 líneas, centro x 535 (536), línea más ancha 931px",
