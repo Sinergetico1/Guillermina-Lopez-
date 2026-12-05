@@ -4,32 +4,32 @@
   "file": "/tmp/claude-0/s/307548224129/scratchpad/abajo/IMG_0791_1xDpZmUiEsqRmAw2MP0BGAe0ADN1dA9hm.MOV",
   "inicio": 0.28,
   "crop": {
-   "sw": 1394,
-   "sh": 2476,
+   "sw": 1382,
+   "sh": 2458,
    "x": 0,
-   "y": 1478,
-   "escala": 1.29,
-   "cara_ancho": 328,
+   "y": 1460,
+   "escala": 1.28,
+   "cara_ancho": 325,
    "cara_px": [
-    496,
-    338
+    492,
+    340
    ]
   }
  },
  "arriba": {
   "file": "/tmp/claude-0/s/307548224129/scratchpad/arriba/A21.mp4",
-  "inicio": 0.0,
+  "inicio": 0.03333333333333333,
   "crop": {
    "sw": 1080,
    "sh": 1920,
    "x": 0,
-   "y": 339,
+   "y": 338,
    "escala": 1.5,
-   "caras_en_tramo": 47,
+   "caras_en_tramo": 49,
    "cara": [
-    584,
-    659,
-    531
+    585,
+    660,
+    528
    ]
   }
  },
@@ -39,6 +39,6 @@
  "fin_arriba": 38.13,
  "fin_palabra": 38.02,
  "fin_txt": "levanta la guardia",
- "duracion_total": 42.863,
+ "duracion_total": 42.83,
  "salida": "/home/user/Guillermina-Lopez-/split/salida/split_cierre_poderoso.mp4"
 }

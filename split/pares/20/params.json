@@ -4,12 +4,12 @@
   "file": "/tmp/claude-0/s/307548224129/scratchpad/abajo/IMG_0833_1tcswiN9mOQOHUhA4EfYAAuO5ZwApPmaR.MOV",
   "inicio": 0.44,
   "crop": {
-   "sw": 1232,
-   "sh": 2188,
-   "x": 152,
-   "y": 997,
-   "escala": 1.14,
-   "cara_ancho": 289,
+   "sw": 1242,
+   "sh": 2208,
+   "x": 162,
+   "y": 1075,
+   "escala": 1.15,
+   "cara_ancho": 291,
    "cara_px": [
     550,
     300
