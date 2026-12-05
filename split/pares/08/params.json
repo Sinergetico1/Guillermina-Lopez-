@@ -1,0 +1,44 @@
+{
+ "nombre": "tres_amigos",
+ "abajo": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/abajo/IMG_0837_1gpbE3QQKFi8VY4o88YeUJZFafGVJQY1y.MOV",
+  "inicio": 0.25,
+  "crop": {
+   "sw": 1480,
+   "sh": 2630,
+   "x": 400,
+   "y": 891,
+   "escala": 1.37,
+   "cara_ancho": 229,
+   "cara_px": [
+    549,
+    300
+   ]
+  }
+ },
+ "arriba": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/arriba/A08.mp4",
+  "inicio": 0.0,
+  "crop": {
+   "sw": 1080,
+   "sh": 1920,
+   "x": 0,
+   "y": 22,
+   "escala": 1.5,
+   "caras_en_tramo": 81,
+   "cara": [
+    630,
+    483,
+    303
+   ]
+  }
+ },
+ "T_FIN_FRASE": 4.65,
+ "T_DESCONGELA": 5.9333,
+ "frase": "Solo necesitas estos|3 tipos de AMIGOS",
+ "fin_arriba": 44.97,
+ "fin_palabra": 44.86,
+ "fin_txt": "a la cara",
+ "duracion_total": 50.903,
+ "salida": "/home/user/Guillermina-Lopez-/split/salida/split_tres_amigos.mp4"
+}

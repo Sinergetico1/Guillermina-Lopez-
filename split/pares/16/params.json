@@ -1,0 +1,44 @@
+{
+ "nombre": "voz_ventas",
+ "abajo": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/abajo/IMG_0832_1Eu3pAWvnK535_B48MlCN406nQkdF2dcX.MOV",
+  "inicio": 0.44,
+  "crop": {
+   "sw": 1124,
+   "sh": 1996,
+   "x": 0,
+   "y": 998,
+   "escala": 1.04,
+   "cara_ancho": 239,
+   "cara_px": [
+    497,
+    336
+   ]
+  }
+ },
+ "arriba": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/arriba/A16.mp4",
+  "inicio": 4.0,
+  "crop": {
+   "sw": 1080,
+   "sh": 1920,
+   "x": 0,
+   "y": 141,
+   "escala": 1.5,
+   "caras_en_tramo": 48,
+   "cara": [
+    481,
+    568,
+    366
+   ]
+  }
+ },
+ "T_FIN_FRASE": 3.15,
+ "T_DESCONGELA": 4.4333,
+ "frase": "Cómo usar tu VOZ|para VENDER más",
+ "fin_arriba": 39.89,
+ "fin_palabra": 39.78,
+ "fin_txt": "emocionar la persona",
+ "duracion_total": 40.323,
+ "salida": "/home/user/Guillermina-Lopez-/split/salida/split_voz_ventas.mp4"
+}

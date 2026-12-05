@@ -1,0 +1,44 @@
+{
+ "nombre": "lo_quiero_pensar",
+ "abajo": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/abajo/IMG_0838_1TytzmFzWVmU_739Ikf4usoULKu0H5IvM.MOV",
+  "inicio": 0.4,
+  "crop": {
+   "sw": 1242,
+   "sh": 2208,
+   "x": 162,
+   "y": 722,
+   "escala": 1.15,
+   "cara_ancho": 212,
+   "cara_px": [
+    550,
+    300
+   ]
+  }
+ },
+ "arriba": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/arriba/A24.mp4",
+  "inicio": 0.0,
+  "crop": {
+   "sw": 1080,
+   "sh": 1920,
+   "x": 0,
+   "y": 206,
+   "escala": 1.5,
+   "caras_en_tramo": 29,
+   "cara": [
+    560,
+    652,
+    338
+   ]
+  }
+ },
+ "T_FIN_FRASE": 3.35,
+ "T_DESCONGELA": 4.6333,
+ "frase": "Te dicen «lo quiero|PENSAR»? Haz esto",
+ "fin_arriba": 49.47,
+ "fin_palabra": 49.36,
+ "fin_txt": "siempre funciona",
+ "duracion_total": 54.103,
+ "salida": "/home/user/Guillermina-Lopez-/split/salida/split_lo_quiero_pensar.mp4"
+}

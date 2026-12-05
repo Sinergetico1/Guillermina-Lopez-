@@ -1,0 +1,190 @@
+[
+ {
+  "id": "02",
+  "abajo": "IMG_0831",
+  "arriba": "A02",
+  "nombre": "colaboracion_arriba",
+  "fin_txt": "círculo correcto",
+  "frase": "Por qué ARRIBA no|hay COMPETENCIA?"
+ },
+ {
+  "id": "03",
+  "abajo": "IMG_0827",
+  "arriba": "A03",
+  "nombre": "miedo_deuda",
+  "inicio": "auto",
+  "fin_txt": "busque un trabajo",
+  "frase": "Por qué le tienes|MIEDO a la DEUDA?"
+ },
+ {
+  "id": "04",
+  "abajo": "IMG_0795",
+  "arriba": "A04",
+  "nombre": "liderazgo_iluminar",
+  "fin_txt": "es reconocimiento",
+  "frase": "Lideras para BRILLAR|o para ILUMINAR?"
+ },
+ {
+  "id": "05",
+  "abajo": "IMG_0793",
+  "arriba": "A05",
+  "nombre": "taqueria_palazuelos",
+  "fin_txt": "en un día",
+  "frase": "Lo que hizo VENDER|más a su TAQUERÍA",
+  "inicio": 34.6
+ },
+ {
+  "id": "06",
+  "abajo": "IMG_0828",
+  "arriba": "A06",
+  "nombre": "copiar_formatos",
+  "fin_txt": "analizar patrones",
+  "frase": "Su primer MILLÓN fue|copiando FORMATOS"
+ },
+ {
+  "id": "07",
+  "abajo": "IMG_0822",
+  "arriba": "A07",
+  "nombre": "indicador_exito",
+  "fin_txt": "no es un no",
+  "frase": "La señal de que vas|a tener ÉXITO"
+ },
+ {
+  "id": "08",
+  "abajo": "IMG_0837",
+  "arriba": "A08",
+  "nombre": "tres_amigos",
+  "fin_txt": "a la cara",
+  "frase": "Solo necesitas estos|3 tipos de AMIGOS"
+ },
+ {
+  "id": "09",
+  "abajo": "IMG_0818",
+  "arriba": "A09",
+  "nombre": "hacer_caso",
+  "inicio_txt": "contratado, estoy cansado",
+  "fin_txt": "de lo que le piden",
+  "frase": "Lo que de verdad|necesita tu EMPRESA"
+ },
+ {
+  "id": "10",
+  "abajo": "IMG_0796",
+  "arriba": "A10",
+  "nombre": "encontrar_pasion",
+  "fin_txt": "tienes que vivir",
+  "frase": "3 pasos para|encontrar tu PASIÓN"
+ },
+ {
+  "id": "11",
+  "abajo": "IMG_0800",
+  "arriba": "A11",
+  "nombre": "dinero_confianza",
+  "fin_txt": "antes de pedir nada",
+  "frase": "El DINERO no va al|que más TRABAJA"
+ },
+ {
+  "id": "12",
+  "abajo": "IMG_0792",
+  "arriba": "A12",
+  "nombre": "edad_emprender",
+  "fin_txt": "años acumulándolo",
+  "frase": "Cuál es la mejor EDAD|para EMPRENDER?"
+ },
+ {
+  "id": "13",
+  "abajo": "IMG_0801",
+  "arriba": "A13",
+  "nombre": "formatos_instagram",
+  "fin_txt": "todos los días",
+  "frase": "Lo estás haciendo MAL|en INSTAGRAM?"
+ },
+ {
+  "id": "14",
+  "abajo": "IMG_0829",
+  "arriba": "A14",
+  "nombre": "amigo_sin_like",
+  "fin_txt": "alguien seas tú",
+  "frase": "Ese AMIGO que ve|todo y no te da LIKE"
+ },
+ {
+  "id": "15",
+  "abajo": "IMG_0797",
+  "arriba": "A15",
+  "nombre": "cierre_amarre",
+  "fin_txt": "negocio es tuyo",
+  "frase": "El CIERRE para que|siempre te digan SÍ"
+ },
+ {
+  "id": "16",
+  "abajo": "IMG_0832",
+  "arriba": "A16",
+  "nombre": "voz_ventas",
+  "fin_txt": "emocionar la persona",
+  "frase": "Cómo usar tu VOZ|para VENDER más",
+  "inicio_txt": "Todo al final se deduce"
+ },
+ {
+  "id": "17",
+  "abajo": "IMG_0834",
+  "arriba": "A17",
+  "nombre": "nadie_te_controla",
+  "fin_txt": "a la primera",
+  "frase": "Que NADIE pueda|CONTROLARTE nunca"
+ },
+ {
+  "id": "18",
+  "abajo": "IMG_0836",
+  "arriba": "A18",
+  "nombre": "tres_personas_riqueza",
+  "fin_txt": "quien las busca",
+  "frase": "Las 3 personas que|atraen la RIQUEZA"
+ },
+ {
+  "id": "19",
+  "abajo": "IMG_0806",
+  "arriba": "A19",
+  "nombre": "dunning_kruger",
+  "fin_txt": "lo que ignora",
+  "frase": "El que MENOS sabe|se cree EXPERTO"
+ },
+ {
+  "id": "20",
+  "abajo": "IMG_0833",
+  "arriba": "A20",
+  "nombre": "tres_trabajos_ceo",
+  "fin_txt": "resuelven sin ti",
+  "frase": "Los 3 únicos TRABAJOS|de un CEO"
+ },
+ {
+  "id": "21",
+  "abajo": "IMG_0791",
+  "arriba": "A21",
+  "nombre": "cierre_poderoso",
+  "fin_txt": "levanta la guardia",
+  "frase": "El CIERRE más|PODEROSO en ventas"
+ },
+ {
+  "id": "22",
+  "abajo": "IMG_0819",
+  "arriba": "A22",
+  "nombre": "ya_eres_lider",
+  "fin_txt": "quien eres",
+  "frase": "Ya eres LÍDER,|aunque no lo creas"
+ },
+ {
+  "id": "23",
+  "abajo": "IMG_0799",
+  "arriba": "A23",
+  "nombre": "un_mes",
+  "fin_txt": "quedado pequeña",
+  "frase": "Regálate un MES y|todo puede CAMBIAR"
+ },
+ {
+  "id": "24",
+  "abajo": "IMG_0838",
+  "arriba": "A24",
+  "nombre": "lo_quiero_pensar",
+  "fin_txt": "siempre funciona",
+  "frase": "Te dicen «lo quiero|PENSAR»? Haz esto"
+ }
+]

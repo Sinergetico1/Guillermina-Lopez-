@@ -1,0 +1,44 @@
+{
+ "nombre": "colaboracion_arriba",
+ "abajo": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/abajo/IMG_0831_1sNdbB-kMwbdauUZmtbKCRCw-Yw_0I0Yq.MOV",
+  "inicio": 0.52,
+  "crop": {
+   "sw": 1080,
+   "sh": 1920,
+   "x": 0,
+   "y": 922,
+   "escala": 1.0,
+   "cara_ancho": 212,
+   "cara_px": [
+    520,
+    326
+   ]
+  }
+ },
+ "arriba": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/arriba/A02.mp4",
+  "inicio": 0.0,
+  "crop": {
+   "sw": 1080,
+   "sh": 1920,
+   "x": 0,
+   "y": 72,
+   "escala": 1.5,
+   "caras_en_tramo": 85,
+   "cara": [
+    658,
+    526,
+    326
+   ]
+  }
+ },
+ "T_FIN_FRASE": 3.5,
+ "T_DESCONGELA": 4.7667,
+ "frase": "Por qué ARRIBA no|hay COMPETENCIA?",
+ "fin_arriba": 42.55,
+ "fin_palabra": 42.44,
+ "fin_txt": "círculo correcto",
+ "duracion_total": 47.317,
+ "salida": "/home/user/Guillermina-Lopez-/split/salida/split_colaboracion_arriba.mp4"
+}

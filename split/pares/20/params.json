@@ -1,0 +1,44 @@
+{
+ "nombre": "tres_trabajos_ceo",
+ "abajo": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/abajo/IMG_0833_1tcswiN9mOQOHUhA4EfYAAuO5ZwApPmaR.MOV",
+  "inicio": 0.44,
+  "crop": {
+   "sw": 1232,
+   "sh": 2188,
+   "x": 152,
+   "y": 997,
+   "escala": 1.14,
+   "cara_ancho": 289,
+   "cara_px": [
+    550,
+    300
+   ]
+  }
+ },
+ "arriba": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/arriba/A20.mp4",
+  "inicio": 0.0,
+  "crop": {
+   "sw": 1080,
+   "sh": 1920,
+   "x": 0,
+   "y": 22,
+   "escala": 1.5,
+   "caras_en_tramo": 77,
+   "cara": [
+    600,
+    483,
+    314
+   ]
+  }
+ },
+ "T_FIN_FRASE": 3.25,
+ "T_DESCONGELA": 4.5333,
+ "frase": "Los 3 únicos TRABAJOS|de un CEO",
+ "fin_arriba": 50.43,
+ "fin_palabra": 50.32,
+ "fin_txt": "resuelven sin ti",
+ "duracion_total": 54.963,
+ "salida": "/home/user/Guillermina-Lopez-/split/salida/split_tres_trabajos_ceo.mp4"
+}

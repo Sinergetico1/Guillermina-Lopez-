@@ -1,0 +1,44 @@
+{
+ "nombre": "cierre_poderoso",
+ "abajo": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/abajo/IMG_0791_1xDpZmUiEsqRmAw2MP0BGAe0ADN1dA9hm.MOV",
+  "inicio": 0.28,
+  "crop": {
+   "sw": 1394,
+   "sh": 2476,
+   "x": 0,
+   "y": 1478,
+   "escala": 1.29,
+   "cara_ancho": 328,
+   "cara_px": [
+    496,
+    338
+   ]
+  }
+ },
+ "arriba": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/arriba/A21.mp4",
+  "inicio": 0.0,
+  "crop": {
+   "sw": 1080,
+   "sh": 1920,
+   "x": 0,
+   "y": 339,
+   "escala": 1.5,
+   "caras_en_tramo": 47,
+   "cara": [
+    584,
+    659,
+    531
+   ]
+  }
+ },
+ "T_FIN_FRASE": 3.45,
+ "T_DESCONGELA": 4.7333,
+ "frase": "El CIERRE más|PODEROSO en ventas",
+ "fin_arriba": 38.13,
+ "fin_palabra": 38.02,
+ "fin_txt": "levanta la guardia",
+ "duracion_total": 42.863,
+ "salida": "/home/user/Guillermina-Lopez-/split/salida/split_cierre_poderoso.mp4"
+}

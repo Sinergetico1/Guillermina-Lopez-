@@ -1,0 +1,44 @@
+{
+ "nombre": "cierre_amarre",
+ "abajo": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/abajo/IMG_0797_1K1Q3m6qCjvS6osZvTDFg2aErLr_iV6Tu.MOV",
+  "inicio": 0.56,
+  "crop": {
+   "sw": 1188,
+   "sh": 2112,
+   "x": 108,
+   "y": 950,
+   "escala": 1.1,
+   "cara_ancho": 287,
+   "cara_px": [
+    548,
+    300
+   ]
+  }
+ },
+ "arriba": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/arriba/A15.mp4",
+  "inicio": 0.0,
+  "crop": {
+   "sw": 1080,
+   "sh": 1920,
+   "x": 0,
+   "y": 185,
+   "escala": 1.5,
+   "caras_en_tramo": 61,
+   "cara": [
+    554,
+    516,
+    514
+   ]
+  }
+ },
+ "T_FIN_FRASE": 2.8,
+ "T_DESCONGELA": 4.0667,
+ "frase": "El CIERRE para que|siempre te digan SÍ",
+ "fin_arriba": 39.97,
+ "fin_palabra": 39.86,
+ "fin_txt": "negocio es tuyo",
+ "duracion_total": 44.037,
+ "salida": "/home/user/Guillermina-Lopez-/split/salida/split_cierre_amarre.mp4"
+}

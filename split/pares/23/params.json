@@ -1,0 +1,44 @@
+{
+ "nombre": "un_mes",
+ "abajo": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/abajo/IMG_0799_12vt_9FDbNxdXm9EviF14ERLXQHtYWZ6k.MOV",
+  "inicio": 1.24,
+  "crop": {
+   "sw": 1166,
+   "sh": 2074,
+   "x": 86,
+   "y": 846,
+   "escala": 1.08,
+   "cara_ancho": 249,
+   "cara_px": [
+    547,
+    300
+   ]
+  }
+ },
+ "arriba": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/arriba/A23.mp4",
+  "inicio": 0.0,
+  "crop": {
+   "sw": 1080,
+   "sh": 1920,
+   "x": 0,
+   "y": 60,
+   "escala": 1.5,
+   "caras_en_tramo": 54,
+   "cara": [
+    621,
+    521,
+    272
+   ]
+  }
+ },
+ "T_FIN_FRASE": 3.05,
+ "T_DESCONGELA": 4.3333,
+ "frase": "Regálate un MES y|todo puede CAMBIAR",
+ "fin_arriba": 34.65,
+ "fin_palabra": 34.54,
+ "fin_txt": "quedado pequeña",
+ "duracion_total": 38.983,
+ "salida": "/home/user/Guillermina-Lopez-/split/salida/split_un_mes.mp4"
+}

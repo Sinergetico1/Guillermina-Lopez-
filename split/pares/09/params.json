@@ -1,0 +1,44 @@
+{
+ "nombre": "hacer_caso",
+ "abajo": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/abajo/IMG_0818_1RhaMed8Fj5naAh9tPQ0y8QHixzufAXFc.MOV",
+  "inicio": 0.72,
+  "crop": {
+   "sw": 1080,
+   "sh": 1920,
+   "x": 0,
+   "y": 671,
+   "escala": 1.0,
+   "cara_ancho": 290,
+   "cara_px": [
+    521,
+    300
+   ]
+  }
+ },
+ "arriba": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/arriba/A09.mp4",
+  "inicio": 116.5,
+  "crop": {
+   "sw": 1080,
+   "sh": 1922,
+   "x": 0,
+   "y": 443,
+   "escala": 1.985,
+   "caras_en_tramo": 45,
+   "cara": [
+    751,
+    904,
+    175
+   ]
+  }
+ },
+ "T_FIN_FRASE": 3.05,
+ "T_DESCONGELA": 4.3333,
+ "frase": "Lo que de verdad|necesita tu EMPRESA",
+ "fin_arriba": 147.07,
+ "fin_palabra": 146.96,
+ "fin_txt": "de lo que le piden",
+ "duracion_total": 34.903,
+ "salida": "/home/user/Guillermina-Lopez-/split/salida/split_hacer_caso.mp4"
+}

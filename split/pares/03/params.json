@@ -1,0 +1,44 @@
+{
+ "nombre": "miedo_deuda",
+ "abajo": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/abajo/IMG_0827_1nycdyNxmahQ5b6oAxKDD5Jm3Oev2D2EC.MOV",
+  "inicio": 1.69,
+  "crop": {
+   "sw": 1178,
+   "sh": 2092,
+   "x": 98,
+   "y": 656,
+   "escala": 1.09,
+   "cara_ancho": 379,
+   "cara_px": [
+    546,
+    300
+   ]
+  }
+ },
+ "arriba": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/arriba/A03.mp4",
+  "inicio": 0.06666666666666667,
+  "crop": {
+   "sw": 1080,
+   "sh": 1920,
+   "x": 0,
+   "y": 231,
+   "escala": 1.5,
+   "caras_en_tramo": 30,
+   "cara": [
+    505,
+    565,
+    508
+   ]
+  }
+ },
+ "T_FIN_FRASE": 4.6,
+ "T_DESCONGELA": 5.8667,
+ "frase": "Por qué le tienes|MIEDO a la DEUDA?",
+ "fin_arriba": 18.23,
+ "fin_palabra": 18.12,
+ "fin_txt": "busque un trabajo",
+ "duracion_total": 24.03,
+ "salida": "/home/user/Guillermina-Lopez-/split/salida/split_miedo_deuda.mp4"
+}

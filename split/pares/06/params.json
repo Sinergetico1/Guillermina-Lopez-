@@ -1,0 +1,44 @@
+{
+ "nombre": "copiar_formatos",
+ "abajo": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/abajo/IMG_0828_13UeZRg53VSyvu0PI3HGVVt-78Fu7-C8V.MOV",
+  "inicio": 0.87,
+  "crop": {
+   "sw": 1080,
+   "sh": 1920,
+   "x": 0,
+   "y": 624,
+   "escala": 1.0,
+   "cara_ancho": 299,
+   "cara_px": [
+    535,
+    300
+   ]
+  }
+ },
+ "arriba": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/arriba/A06.mp4",
+  "inicio": 0.0,
+  "crop": {
+   "sw": 1080,
+   "sh": 1920,
+   "x": 0,
+   "y": 254,
+   "escala": 1.5,
+   "caras_en_tramo": 86,
+   "cara": [
+    434,
+    556,
+    559
+   ]
+  }
+ },
+ "T_FIN_FRASE": 3.0,
+ "T_DESCONGELA": 4.2667,
+ "frase": "Su primer MILLÓN fue|copiando FORMATOS",
+ "fin_arriba": 44.11,
+ "fin_palabra": 44.0,
+ "fin_txt": "analizar patrones",
+ "duracion_total": 48.377,
+ "salida": "/home/user/Guillermina-Lopez-/split/salida/split_copiar_formatos.mp4"
+}

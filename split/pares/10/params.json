@@ -1,0 +1,44 @@
+{
+ "nombre": "encontrar_pasion",
+ "abajo": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/abajo/IMG_0796_1QRvjosV5tqYFVkH9n7Lo4QaQUDDECXaN.MOV",
+  "inicio": 1.17,
+  "crop": {
+   "sw": 1080,
+   "sh": 1920,
+   "x": 0,
+   "y": 922,
+   "escala": 1.0,
+   "cara_ancho": 251,
+   "cara_px": [
+    530,
+    308
+   ]
+  }
+ },
+ "arriba": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/arriba/A10.mp4",
+  "inicio": 0.0,
+  "crop": {
+   "sw": 1080,
+   "sh": 1920,
+   "x": 0,
+   "y": 390,
+   "escala": 1.5,
+   "caras_en_tramo": 35,
+   "cara": [
+    655,
+    661,
+    606
+   ]
+  }
+ },
+ "T_FIN_FRASE": 3.4,
+ "T_DESCONGELA": 4.6667,
+ "frase": "3 pasos para|encontrar tu PASIÓN",
+ "fin_arriba": 17.79,
+ "fin_palabra": 17.68,
+ "fin_txt": "tienes que vivir",
+ "duracion_total": 22.457,
+ "salida": "/home/user/Guillermina-Lopez-/split/salida/split_encontrar_pasion.mp4"
+}

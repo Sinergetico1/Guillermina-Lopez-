@@ -1,0 +1,44 @@
+{
+ "nombre": "ya_eres_lider",
+ "abajo": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/abajo/IMG_0819_1_dzsNOeYn3dr6h7kyoVvmnHqd08i8fjt.MOV",
+  "inicio": 0.42,
+  "crop": {
+   "sw": 1134,
+   "sh": 2016,
+   "x": 54,
+   "y": 706,
+   "escala": 1.05,
+   "cara_ancho": 286,
+   "cara_px": [
+    549,
+    300
+   ]
+  }
+ },
+ "arriba": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/arriba/A22.mp4",
+  "inicio": 0.0,
+  "crop": {
+   "sw": 1080,
+   "sh": 1922,
+   "x": 0,
+   "y": 534,
+   "escala": 2.25,
+   "caras_en_tramo": 57,
+   "cara": [
+    591,
+    684,
+    792
+   ]
+  }
+ },
+ "T_FIN_FRASE": 3.7,
+ "T_DESCONGELA": 4.9667,
+ "frase": "Ya eres LÍDER,|aunque no lo creas",
+ "fin_arriba": 34.75,
+ "fin_palabra": 34.64,
+ "fin_txt": "quien eres",
+ "duracion_total": 39.717,
+ "salida": "/home/user/Guillermina-Lopez-/split/salida/split_ya_eres_lider.mp4"
+}

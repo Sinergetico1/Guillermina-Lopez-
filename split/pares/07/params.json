@@ -1,0 +1,44 @@
+{
+ "nombre": "indicador_exito",
+ "abajo": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/abajo/IMG_0822_1mECr_YiJdbDSXv3bUmRdMzzBDpH8kTyl.MOV",
+  "inicio": 1.0,
+  "crop": {
+   "sw": 1080,
+   "sh": 1920,
+   "x": 0,
+   "y": 653,
+   "escala": 1.0,
+   "cara_ancho": 285,
+   "cara_px": [
+    534,
+    300
+   ]
+  }
+ },
+ "arriba": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/arriba/A07.mp4",
+  "inicio": 0.0,
+  "crop": {
+   "sw": 1080,
+   "sh": 1920,
+   "x": 0,
+   "y": 31,
+   "escala": 1.5,
+   "caras_en_tramo": 69,
+   "cara": [
+    667,
+    492,
+    254
+   ]
+  }
+ },
+ "T_FIN_FRASE": 3.25,
+ "T_DESCONGELA": 4.5333,
+ "frase": "La señal de que vas|a tener ÉXITO",
+ "fin_arriba": 38.19,
+ "fin_palabra": 38.08,
+ "fin_txt": "no es un no",
+ "duracion_total": 42.723,
+ "salida": "/home/user/Guillermina-Lopez-/split/salida/split_indicador_exito.mp4"
+}

@@ -1,0 +1,44 @@
+{
+ "nombre": "formatos_instagram",
+ "abajo": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/abajo/IMG_0801_1_wAX5IV-GgkQ1LAWUntdwZWzwa_guIEQ.MOV",
+  "inicio": 0.46,
+  "crop": {
+   "sw": 1080,
+   "sh": 1920,
+   "x": 0,
+   "y": 836,
+   "escala": 1.0,
+   "cara_ancho": 251,
+   "cara_px": [
+    488,
+    300
+   ]
+  }
+ },
+ "arriba": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/arriba/A13.mp4",
+  "inicio": 0.0,
+  "crop": {
+   "sw": 1080,
+   "sh": 1920,
+   "x": 0,
+   "y": 347,
+   "escala": 1.5,
+   "caras_en_tramo": 81,
+   "cara": [
+    538,
+    808,
+    280
+   ]
+  }
+ },
+ "T_FIN_FRASE": 3.9,
+ "T_DESCONGELA": 5.1667,
+ "frase": "Lo estás haciendo MAL|en INSTAGRAM?",
+ "fin_arriba": 38.51,
+ "fin_palabra": 38.4,
+ "fin_txt": "todos los días",
+ "duracion_total": 43.677,
+ "salida": "/home/user/Guillermina-Lopez-/split/salida/split_formatos_instagram.mp4"
+}

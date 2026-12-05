@@ -1,0 +1,44 @@
+{
+ "nombre": "edad_emprender",
+ "abajo": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/abajo/IMG_0792_1oNF3Vnk9s1KZ9DBLxhf7D30hGv5C2N2q.MOV",
+  "inicio": 1.72,
+  "crop": {
+   "sw": 1112,
+   "sh": 1978,
+   "x": 20,
+   "y": 980,
+   "escala": 1.03,
+   "cara_ancho": 178,
+   "cara_px": [
+    507,
+    337
+   ]
+  }
+ },
+ "arriba": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/arriba/A12.mp4",
+  "inicio": 0.0,
+  "crop": {
+   "sw": 1080,
+   "sh": 1920,
+   "x": 0,
+   "y": 33,
+   "escala": 1.5,
+   "caras_en_tramo": 81,
+   "cara": [
+    622,
+    494,
+    302
+   ]
+  }
+ },
+ "T_FIN_FRASE": 3.15,
+ "T_DESCONGELA": 4.4333,
+ "frase": "Cuál es la mejor EDAD|para EMPRENDER?",
+ "fin_arriba": 44.35,
+ "fin_palabra": 44.24,
+ "fin_txt": "años acumulándolo",
+ "duracion_total": 48.783,
+ "salida": "/home/user/Guillermina-Lopez-/split/salida/split_edad_emprender.mp4"
+}

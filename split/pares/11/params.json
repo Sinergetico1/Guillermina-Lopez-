@@ -1,0 +1,44 @@
+{
+ "nombre": "dinero_confianza",
+ "abajo": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/abajo/IMG_0800_1sXiaqKJgOIeIdjupx0v8KTZY8jwspKf1.MOV",
+  "inicio": 0.62,
+  "crop": {
+   "sw": 1080,
+   "sh": 1920,
+   "x": 0,
+   "y": 720,
+   "escala": 1.0,
+   "cara_ancho": 248,
+   "cara_px": [
+    465,
+    300
+   ]
+  }
+ },
+ "arriba": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/arriba/A11.mp4",
+  "inicio": 0.0,
+  "crop": {
+   "sw": 1080,
+   "sh": 1920,
+   "x": 0,
+   "y": 0,
+   "escala": 1.5,
+   "caras_en_tramo": 66,
+   "cara": [
+    645,
+    407,
+    296
+   ]
+  }
+ },
+ "T_FIN_FRASE": 3.7,
+ "T_DESCONGELA": 4.9667,
+ "frase": "El DINERO no va al|que más TRABAJA",
+ "fin_arriba": 35.01,
+ "fin_palabra": 34.9,
+ "fin_txt": "antes de pedir nada",
+ "duracion_total": 39.977,
+ "salida": "/home/user/Guillermina-Lopez-/split/salida/split_dinero_confianza.mp4"
+}

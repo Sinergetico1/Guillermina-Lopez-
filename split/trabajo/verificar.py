@@ -42,8 +42,8 @@ sep = max(np.std(G[i][921]) for i in [N, nlen//2])
 ok(2,"2_sin_separador", f"desv. estándar fila 921 = {sep:.1f} (no es una línea uniforme)", sep > 3)
 
 # 3 congelado (panel arriba sin la zona del cuadro para la parte 'después')
-dc = max(d[:N-1]); dp = min(d[N-1:N+9])
-ok(3,"3_congelado", f"máx diff frames 0..{N-1} = {dc:.3f}; mín diff en los 10 frames desde {N} = {dp:.3f}", dc <= 0.1 and dp > 0.3)
+dc = max(d[:N-1]); d10 = d680[N-1:N+9]; dp = float(np.mean(d10))   # sin la zona del cuadro (y<680)
+ok(3,"3_congelado", f"máx diff frames 0..{N-1} = {dc:.3f}; diff media en los 10 frames desde {N} = {dp:.3f} (mín {min(d10):.3f}, máx {max(d10):.3f}; con fuentes de 25 fps 1 de cada 5 frames se repite)", dc <= 0.1 and dp > 0.3)
 # primer frame que cambia (fuera del cuadro): debe ser N
 primero = next(i+1 for i,x in enumerate(d680) if x > 0.05)
 
@@ -61,9 +61,13 @@ ok(4,"4_T_DESCONGELA", f"descongela en frame {primero} = {primero/FPS:.3f}s; fin
 # 5 cuadro
 f1, f2 = frames[N-1], frames[N]
 blanco = lambda f: (f[...,0]>=250)&(f[...,1]>=250)&(f[...,2]>=250)
-b = blanco(f1); rows = np.where(b[:, 540])[0]; rows = rows[(rows>600)&(rows<922)]
-cols = np.where(b[690])[0]
-caja = (cols.min(), rows.min(), cols.max(), rows.max())
+# bordes del cuadro: filas/columnas casi todas blancas en el frame N-1 y que NO lo son (o cambian) en el frame N
+b1, b2 = blanco(f1), blanco(f2)
+fr = lambda b, y: b[y, 25:1048].mean(); fc = lambda b, x: b[681:906, x].mean()
+filas = [y for y in range(640, 922) if fr(b1, y) > 0.9 and not fr(b2, y) > 0.9]
+cols = [x for x in range(0, 1080) if fc(b1, x) > 0.9 and not fc(b2, x) > 0.9]
+# bandas que ya eran blancas en el fondo (p. ej. pared blanca bajo el cuadro) no cuentan si no cambian
+caja = (min(cols), min(filas), max(cols), max(filas))
 interior = f1[681:906, 25:1048]; cnt_bl = blanco(interior).mean()
 negro = (f1[681:906,25:1048].max(2) < 80)
 ys, xs = np.where(negro); cx_txt = 25 + (xs.min()+xs.max())/2; ancho = xs.max()-xs.min()+1

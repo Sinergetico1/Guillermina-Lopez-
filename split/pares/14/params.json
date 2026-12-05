@@ -1,0 +1,44 @@
+{
+ "nombre": "amigo_sin_like",
+ "abajo": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/abajo/IMG_0829_132UJs2ntBfyp_S0YfoRRLLmT2tuNnHOe.MOV",
+  "inicio": 0.85,
+  "crop": {
+   "sw": 1080,
+   "sh": 1920,
+   "x": 0,
+   "y": 597,
+   "escala": 1.0,
+   "cara_ancho": 291,
+   "cara_px": [
+    528,
+    300
+   ]
+  }
+ },
+ "arriba": {
+  "file": "/tmp/claude-0/s/307548224129/scratchpad/arriba/A14.mp4",
+  "inicio": 0.0,
+  "crop": {
+   "sw": 1080,
+   "sh": 1920,
+   "x": 0,
+   "y": 34,
+   "escala": 1.5,
+   "caras_en_tramo": 78,
+   "cara": [
+    614,
+    495,
+    302
+   ]
+  }
+ },
+ "T_FIN_FRASE": 3.9,
+ "T_DESCONGELA": 5.1667,
+ "frase": "Ese AMIGO que ve|todo y no te da LIKE",
+ "fin_arriba": 42.99,
+ "fin_palabra": 42.88,
+ "fin_txt": "alguien seas tú",
+ "duracion_total": 48.157,
+ "salida": "/home/user/Guillermina-Lopez-/split/salida/split_amigo_sin_like.mp4"
+}
