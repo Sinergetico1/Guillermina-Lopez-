@@ -1,0 +1,66 @@
+{
+ "1_formato": {
+  "valor": "1080x1920 30/1 h264 yuv420p aac 48000Hz 2ch",
+  "ok": true
+ },
+ "1_duracion": {
+  "valor": "1310 frames = 43.667s (esperado 43.677s)",
+  "ok": true
+ },
+ "2_sin_barras_negras": {
+  "valor": "luma máxima a lo largo del video de cada borde (arr: sup/inf/izq/der, abj: sup/inf/izq/der) = [134, 217, 145, 150, 195, 65, 137, 66]; mínimo en frames clave 47.8 (bajo 8 solo si el propio clip es oscuro en ese momento)",
+  "ok": true
+ },
+ "2_sin_separador": {
+  "valor": "desv. estándar fila 921 = 76.4 (no es una línea uniforme)",
+  "ok": true
+ },
+ "3_congelado": {
+  "valor": "máx diff frames 0..154 = 0.023; diff media en los 10 frames desde 155 = 1.085 (mín 0.018, máx 2.605; con fuentes de 25 fps 1 de cada 5 frames se repite)",
+  "ok": true
+ },
+ "4_T_DESCONGELA": {
+  "valor": "descongela en frame 155 = 5.167s; fin acústico 3.90s + 1.27 = 5.170s; voz empieza en 0.00s",
+  "ok": true
+ },
+ "5_cuadro_posicion": {
+  "valor": "caja x 27–1047, y 682–905",
+  "ok": true
+ },
+ "5_cuadro_presente_ausente": {
+  "valor": "frame 154: 78% blanco, dif. vs cuadro 0.3; frame 155: 56% blanco, dif. vs cuadro 96.4",
+  "ok": true
+ },
+ "5_texto": {
+  "valor": "2 líneas, centro x 538 (536), línea más ancha 973px",
+  "ok": true
+ },
+ "5_ocr": {
+  "valor": "OCR «Lo estás haciendo MAL en INSTAGRAM?» vs «Lo estás haciendo MAL en INSTAGRAM?»: similitud sin acentos 1.000 (Tesseract confunde acentos en mayúsculas; la exactitud letra por letra la da la comparación de píxeles)",
+  "ok": true
+ },
+ "5_pixeles_vs_frase_aprobada": {
+  "valor": "diferencia media vs PNG de la frase aprobada (con acentos) = 0.27/255",
+  "ok": true
+ },
+ "6_loudness": {
+  "valor": "integrado -14.2 LUFS (ffmpeg) / -14.3 (pyloudnorm); true peak -2.4 dBTP",
+  "ok": true
+ },
+ "6_tramos": {
+  "valor": "Guille -14.6 LUFS, arriba -14.3 LUFS, diferencia 0.34 LU",
+  "ok": true
+ },
+ "6_transcripcion_tramos": {
+  "valor": "antes: «¿Ya vieron lo que acabo de encontrar?  ¡Está buenísimo!» | después: «El 90% de las personas que publican en Instagram lo están haciendo mal.  Te voy a contar p…eles al mes  y historias todos los días.»",
+  "ok": true
+ },
+ "7_cara_guille": {
+  "valor": "centro x 45.1%, y 30.1% (300px), ancho 248px (n=80)",
+  "ok": true
+ },
+ "8_sin_extras": {
+  "valor": "sin música/SFX/zoom/transiciones/textos extra: el filtro solo hace trim, escala fija, recorte fijo, tpad, vstack y overlay del cuadro",
+  "ok": true
+ }
+}
