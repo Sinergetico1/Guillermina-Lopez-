@@ -1,0 +1,17 @@
+OK   1_formato 1080x1920 30/1 h264 yuv420p aac 48000Hz 2ch
+OK   1_duracion 1034 frames = 34.467s (esperado 34.477s)
+FALLA 2_sin_barras_negras luma media mínima de filas/columnas de borde = 3.9
+OK   2_sin_separador desv. estándar fila 921 = 80.2 (no es una línea uniforme)
+OK   3_congelado máx diff frames 0..127 = 0.024; diff media en los 10 frames desde 128 = 8.751 (mín 0.053, máx 61.402; con fuentes de 25 fps 1 de cada 5 frames se repite)
+OK   4_T_DESCONGELA descongela en frame 128 = 4.267s; fin acústico 3.00s + 1.27 = 4.270s; voz empieza en 0.00s
+OK   5_cuadro_posicion caja x 25–1047, y 682–905
+OK   5_cuadro_presente_ausente frame 127: 77% blanco, dif. vs cuadro 0.3; frame 128: 0% blanco, dif. vs cuadro 179.8
+OK   5_texto 2 líneas, centro x 537 (536), línea más ancha 861px
+FALLA 5_ocr OCR «Lo que hizo VENDER más a su TAQUERIÍIA» vs «Lo que hizo VENDER más a su TAQUERÍA» (Tesseract no lee acentos en mayúscula; se comparan sin ellos)
+OK   5_pixeles_vs_frase_aprobada diferencia media vs PNG de la frase aprobada (con acentos) = 0.26/255
+OK   6_loudness integrado -14.0 LUFS (ffmpeg) / -14.1 (pyloudnorm); true peak -1.5 dBTP
+OK   6_tramos Guille -14.4 LUFS, arriba -14.0 LUFS, diferencia 0.34 LU
+OK   6_transcripcion_tramos antes: «Esto que te voy a enseñar, está a otro nivel.» | después: «Pero un día venían pasándonos mariachis y agarré y los vi y les dije a ver muchachos  véng…il, 100 mil, 140 mil, 150 mil en un día.»
+OK   7_cara_guille centro x 43.5%, y 30.3% (302px), ancho 310px (n=69)
+OK   8_sin_extras sin música/SFX/zoom/transiciones/textos extra: el filtro solo hace trim, escala fija, recorte fijo, tpad, vstack y overlay del cuadro
+HAY FALLAS
