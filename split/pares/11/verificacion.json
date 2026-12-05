@@ -8,15 +8,15 @@
   "ok": true
  },
  "2_sin_barras_negras": {
-  "valor": "luma máxima a lo largo del video de cada borde (arr: sup/inf/izq/der, abj: sup/inf/izq/der) = [135, 96, 109, 151, 153, 120, 125, 185]; mínimo en frames clave 84.5 (bajo 8 solo si el propio clip es oscuro en ese momento)",
+  "valor": "luma máxima a lo largo del video de cada borde (arr: sup/inf/izq/der, abj: sup/inf/izq/der) = [135, 96, 109, 151, 142, 120, 126, 185]; mínimo en frames clave 84.8 (bajo 8 solo si el propio clip es oscuro en ese momento)",
   "ok": true
  },
  "2_sin_separador": {
-  "valor": "desv. estándar fila 921 = 53.2 (no es una línea uniforme)",
+  "valor": "desv. estándar fila 921 = 53.0 (no es una línea uniforme)",
   "ok": true
  },
  "3_congelado": {
-  "valor": "máx diff frames 0..148 = 0.018; diff media en los 10 frames desde 149 = 3.637 (mín 0.011, máx 6.964; con fuentes de 25 fps 1 de cada 5 frames se repite)",
+  "valor": "máx diff frames 0..148 = 0.018; diff media en los 10 frames desde 149 = 3.637 (mín 0.013, máx 6.963; con fuentes de 25 fps 1 de cada 5 frames se repite)",
   "ok": true
  },
  "4_T_DESCONGELA": {
@@ -44,11 +44,11 @@
   "ok": true
  },
  "6_loudness": {
-  "valor": "integrado -14.1 LUFS (ffmpeg) / -14.1 (pyloudnorm); true peak 0.5 dBTP",
-  "ok": false
+  "valor": "integrado -14.0 LUFS (ffmpeg) / -14.0 (pyloudnorm); true peak -2.0 dBTP",
+  "ok": true
  },
  "6_tramos": {
-  "valor": "Guille -14.1 LUFS, arriba -14.1 LUFS, diferencia 0.04 LU",
+  "valor": "Guille -14.0 LUFS, arriba -14.0 LUFS, diferencia 0.02 LU",
   "ok": true
  },
  "6_transcripcion_tramos": {
@@ -56,7 +56,7 @@
   "ok": true
  },
  "7_cara_guille": {
-  "valor": "centro x 43.4%, y 30.3% (302px), ancho 242px (n=78)",
+  "valor": "centro x 43.3%, y 31.4% (313px), ancho 242px (n=77)",
   "ok": true
  },
  "8_sin_extras": {
