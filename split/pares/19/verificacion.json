@@ -8,15 +8,15 @@
   "ok": true
  },
  "2_sin_barras_negras": {
-  "valor": "luma máxima a lo largo del video de cada borde (arr: sup/inf/izq/der, abj: sup/inf/izq/der) = [166, 132, 192, 168, 195, 107, 122, 69]; mínimo en frames clave 68.4 (bajo 8 solo si el propio clip es oscuro en ese momento)",
+  "valor": "luma máxima a lo largo del video de cada borde (arr: sup/inf/izq/der, abj: sup/inf/izq/der) = [166, 132, 192, 168, 196, 107, 123, 70]; mínimo en frames clave 68.7 (bajo 8 solo si el propio clip es oscuro en ese momento)",
   "ok": true
  },
  "2_sin_separador": {
-  "valor": "desv. estándar fila 921 = 42.3 (no es una línea uniforme)",
+  "valor": "desv. estándar fila 921 = 42.1 (no es una línea uniforme)",
   "ok": true
  },
  "3_congelado": {
-  "valor": "máx diff frames 0..142 = 0.022; diff media en los 10 frames desde 143 = 2.525 (mín 0.015, máx 4.085; con fuentes de 25 fps 1 de cada 5 frames se repite)",
+  "valor": "máx diff frames 0..142 = 0.022; diff media en los 10 frames desde 143 = 2.525 (mín 0.014, máx 4.084; con fuentes de 25 fps 1 de cada 5 frames se repite)",
   "ok": true
  },
  "4_T_DESCONGELA": {
@@ -44,19 +44,19 @@
   "ok": true
  },
  "6_loudness": {
-  "valor": "integrado -14.0 LUFS (ffmpeg) / -14.0 (pyloudnorm); true peak -1.8 dBTP",
+  "valor": "integrado -14.0 LUFS (ffmpeg) / -14.1 (pyloudnorm); true peak -1.6 dBTP",
   "ok": true
  },
  "6_tramos": {
-  "valor": "Guille -15.1 LUFS, arriba -13.9 LUFS, diferencia 1.22 LU",
-  "ok": false
+  "valor": "Guille -14.0 LUFS, arriba -14.0 LUFS, diferencia 0.00 LU",
+  "ok": true
  },
  "6_transcripcion_tramos": {
   "valor": "antes: «Ya conocían esta información, está buenísima.» | después: «Hay personas que creen saberlo todo y son precisamente las que menos saben.  Y esto tiene … ni imaginar el tamaño de lo que ignora.»",
   "ok": true
  },
  "7_cara_guille": {
-  "valor": "centro x 50.7%, y 30.3% (302px), ancho 265px (n=66)",
+  "valor": "centro x 50.7%, y 30.4% (304px), ancho 264px (n=66)",
   "ok": true
  },
  "8_sin_extras": {
