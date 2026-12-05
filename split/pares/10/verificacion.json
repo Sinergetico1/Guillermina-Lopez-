@@ -1,0 +1,66 @@
+{
+ "1_formato": {
+  "valor": "1080x1920 30/1 h264 yuv420p aac 48000Hz 2ch",
+  "ok": true
+ },
+ "1_duracion": {
+  "valor": "674 frames = 22.467s (esperado 22.457s)",
+  "ok": true
+ },
+ "2_sin_barras_negras": {
+  "valor": "luma máxima a lo largo del video de cada borde (arr: sup/inf/izq/der, abj: sup/inf/izq/der) = [191, 185, 175, 180, 177, 153, 111, 126]; mínimo en frames clave 73.7 (bajo 8 solo si el propio clip es oscuro en ese momento)",
+  "ok": true
+ },
+ "2_sin_separador": {
+  "valor": "desv. estándar fila 921 = 90.7 (no es una línea uniforme)",
+  "ok": true
+ },
+ "3_congelado": {
+  "valor": "máx diff frames 0..139 = 0.021; diff media en los 10 frames desde 140 = 3.875 (mín 0.038, máx 6.092; con fuentes de 25 fps 1 de cada 5 frames se repite)",
+  "ok": true
+ },
+ "4_T_DESCONGELA": {
+  "valor": "descongela en frame 140 = 4.667s; fin acústico 3.40s + 1.27 = 4.670s; voz empieza en 0.00s",
+  "ok": true
+ },
+ "5_cuadro_posicion": {
+  "valor": "caja x 25–1047, y 682–905",
+  "ok": true
+ },
+ "5_cuadro_presente_ausente": {
+  "valor": "frame 139: 82% blanco, dif. vs cuadro 0.2; frame 140: 20% blanco, dif. vs cuadro 142.5",
+  "ok": true
+ },
+ "5_texto": {
+  "valor": "2 líneas, centro x 534 (536), línea más ancha 878px",
+  "ok": true
+ },
+ "5_ocr": {
+  "valor": "OCR «3 pasos para ) encontrar tu PASION» vs «3 pasos para encontrar tu PASIÓN»: similitud sin acentos 0.970 (Tesseract confunde acentos en mayúsculas; la exactitud letra por letra la da la comparación de píxeles)",
+  "ok": true
+ },
+ "5_pixeles_vs_frase_aprobada": {
+  "valor": "diferencia media vs PNG de la frase aprobada (con acentos) = 0.21/255",
+  "ok": true
+ },
+ "6_loudness": {
+  "valor": "integrado -14.4 LUFS (ffmpeg) / -14.4 (pyloudnorm); true peak -1.4 dBTP",
+  "ok": true
+ },
+ "6_tramos": {
+  "valor": "Guille -14.2 LUFS, arriba -14.5 LUFS, diferencia 0.31 LU",
+  "ok": true
+ },
+ "6_transcripcion_tramos": {
+  "valor": "antes: «¿Ya vieron esto? Se los tenía que compartir.» | después: «Primero, tienes que buscar algo que se te dé muy bien.  Y es muy raro que se te dé muy bie…r por esto?  Porque tú tienes que vivir.»",
+  "ok": true
+ },
+ "7_cara_guille": {
+  "valor": "centro x 49.3%, y 30.3% (302px), ancho 253px (n=45)",
+  "ok": true
+ },
+ "8_sin_extras": {
+  "valor": "sin música/SFX/zoom/transiciones/textos extra: el filtro solo hace trim, escala fija, recorte fijo, tpad, vstack y overlay del cuadro",
+  "ok": true
+ }
+}
