@@ -48,22 +48,26 @@ g *= 10**((OBJ-lg)/20); u *= 10**((OBJ-lu)/20)
 f = int(0.010*SR)                                   # micro-fundido de 10 ms en el corte
 g[-f:] *= np.linspace(1, 0, f)[:, None]; u[:f] *= np.linspace(0, 1, f)[:, None]
 mix = np.concatenate([g, u])
-# true peak (sobremuestreo x4); si pasa de -1 dBTP se baja la ganancia global en lo necesario
+# true peak (sobremuestreo x4). Limitador de picos con anticipación: la ganancia por muestra es el mínimo
+# requerido en una ventana de ±2k muestras, suavizado con media de k: así nunca supera lo requerido.
 from scipy.signal import resample_poly
-tp = 20*np.log10(np.abs(resample_poly(mix, 4, 1, axis=0)).max()+1e-12)
-if tp > -1.2:
-    # limitador suave por picos: ganancia por muestra con ataque/relevo de 5/80 ms
-    thr = 10**(-1.5/20); env = np.abs(resample_poly(mix, 4, 1, axis=0)).max(1).reshape(-1, 4).max(1)
-    gain = np.minimum(1, thr/np.maximum(env, 1e-9))
-    from scipy.ndimage import minimum_filter1d, uniform_filter1d
-    gain = uniform_filter1d(minimum_filter1d(gain, int(0.005*SR)*2+1), int(0.005*SR)*2+1)
-    mix *= gain[:, None]
+from scipy.ndimage import minimum_filter1d, uniform_filter1d
+def tp_db(x): return 20*np.log10(np.abs(resample_poly(x, 4, 1, axis=0)).max()+1e-12)
+tp = tp_db(mix); objetivo_tp = -2.0
+for _ in range(4):
+    if tp_db(mix) <= objetivo_tp: break
+    thr = 10**(objetivo_tp/20)
+    env = np.abs(resample_poly(mix, 4, 1, axis=0)).max(1)[:len(mix)*4].reshape(-1, 4).max(1)
+    req = np.minimum(1, thr/np.maximum(env, 1e-9)); k = int(0.005*SR)
+    gain = uniform_filter1d(minimum_filter1d(req, 2*k+1), k+1)
+    mix = mix * np.minimum(gain, req[:len(gain)] if False else gain)[:, None]
+    objetivo_tp -= 0.2
 wav = os.path.join(D, "audio.wav"); sf.write(wav, mix, SR, subtype="FLOAT")
 out = P["salida"]
 subprocess.run(["ffmpeg","-v","error","-y",*inputs,"-i",wav,"-filter_complex",vfilt(),
                 "-map","[v]","-map","3:a","-r",str(FPS),"-c:v","libx264","-crf","18","-preset","medium",
                 "-pix_fmt","yuv420p","-c:a","aac","-b:a","192k","-ar","48000","-ac","2",
                 "-t",f"{T:.6f}","-movflags","+faststart",out], check=True)
-json.dump(dict(cuadro=info, N_congelado=N, N_total=NT, LUFS_guille_orig=lg, LUFS_arriba_orig=lu, tp_premix=tp),
+json.dump(dict(cuadro=info, N_congelado=N, N_total=NT, LUFS_guille_orig=lg, LUFS_arriba_orig=lu, tp_premix=tp, tp_final=tp_db(mix)),
           open(os.path.join(D, "render_info.json"), "w"), indent=1)
 print("ok", out)

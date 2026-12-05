@@ -1,0 +1,17 @@
+OK   1_formato 1080x1920 30/1 h264 yuv420p aac 48000Hz 2ch
+OK   1_duracion 1199 frames = 39.967s (esperado 39.977s)
+OK   2_sin_barras_negras luma máxima a lo largo del video de cada borde (arr: sup/inf/izq/der, abj: sup/inf/izq/der) = [135, 96, 109, 151, 153, 120, 125, 185]; mínimo en frames clave 84.5 (bajo 8 solo si el propio clip es oscuro en ese momento)
+OK   2_sin_separador desv. estándar fila 921 = 53.2 (no es una línea uniforme)
+OK   3_congelado máx diff frames 0..148 = 0.018; diff media en los 10 frames desde 149 = 3.637 (mín 0.011, máx 6.964; con fuentes de 25 fps 1 de cada 5 frames se repite)
+OK   4_T_DESCONGELA descongela en frame 149 = 4.967s; fin acústico 3.70s + 1.27 = 4.970s; voz empieza en 0.00s
+OK   5_cuadro_posicion caja x 26–1047, y 682–905
+OK   5_cuadro_presente_ausente frame 148: 79% blanco, dif. vs cuadro 0.2; frame 149: 0% blanco, dif. vs cuadro 142.1
+OK   5_texto 2 líneas, centro x 536 (536), línea más ancha 790px
+OK   5_ocr OCR «El DINERO no va al que más TRABAJA» vs «El DINERO no va al que más TRABAJA»: similitud sin acentos 1.000 (Tesseract confunde acentos en mayúsculas; la exactitud letra por letra la da la comparación de píxeles)
+OK   5_pixeles_vs_frase_aprobada diferencia media vs PNG de la frase aprobada (con acentos) = 0.25/255
+FALLA 6_loudness integrado -14.1 LUFS (ffmpeg) / -14.1 (pyloudnorm); true peak 0.5 dBTP
+OK   6_tramos Guille -14.1 LUFS, arriba -14.1 LUFS, diferencia 0.04 LU
+OK   6_transcripcion_tramos antes: «Espérense a ver esto porque está increíble.» | después: «Mira, digan lo que digan, el dinero está de verdad, te juro, por todas partes.  Pero te en…ue genera confianza antes de pedir nada.»
+OK   7_cara_guille centro x 43.4%, y 30.3% (302px), ancho 242px (n=78)
+OK   8_sin_extras sin música/SFX/zoom/transiciones/textos extra: el filtro solo hace trim, escala fija, recorte fijo, tpad, vstack y overlay del cuadro
+HAY FALLAS
