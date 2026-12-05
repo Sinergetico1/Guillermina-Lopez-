@@ -4,6 +4,7 @@ import sys, json, glob, os, re, subprocess, tempfile, unicodedata, numpy as np, 
 from analizar import caras
 FPS = 30
 plan, lote, dtr, dpares, dsal = sys.argv[1:6]
+solo = set(sys.argv[6:])   # ids opcionales: regenerar solo esos pares
 L = json.load(open(lote))
 norm = lambda s: re.sub(r"[^a-zñ0-9 ]", "", unicodedata.normalize("NFC", s.lower()).replace("á","a").replace("é","e").replace("í","i").replace("ó","o").replace("ú","u"))
 
@@ -59,6 +60,7 @@ def crop_arriba(f, a, t0, t1):
                 escala=round(s,3), caras_en_tramo=len(c), cara=[round(cx*s), round(cy*s), round(w*s)])
 
 for p in json.load(open(plan)):
+    if solo and p["id"] not in solo: continue
     fab = [k for k in L["abajo"] if os.path.basename(k).startswith(p["abajo"]+"_")][0]
     far = [k for k in L["arriba"] if os.path.basename(k).startswith(p["arriba"])][0]
     a = dict(L["abajo"][fab]); r = L["arriba"][far]
@@ -85,6 +87,8 @@ for p in json.load(open(plan)):
     fin_ar = round(fin_palabra + 0.11, 3)
     total = t_desc + fin_ar - ini_a
     falta = ini_b + total - a["dur"]
+    _,_,cu = caras(fab, cada=1.0, mint=ini_b, maxt=ini_b+total, minfrac=0.15 if a["w"] and a["w"] >= 0.14*a["W"] else 0.15)
+    if cu: a.update(cx=float(np.median([x[1] for x in cu])), cy=float(np.median([x[2] for x in cu])), w=float(np.median([x[3] for x in cu])), n=len(cu))
     prm = dict(nombre=p["nombre"], abajo=dict(file=fab, inicio=ini_b, crop=crop_abajo(a)),
                arriba=dict(file=far, inicio=ini_a, crop=crop_arriba(far, r, ini_a, fin_ar)),
                T_FIN_FRASE=t_fin, T_DESCONGELA=round(t_desc,4), frase=p["frase"], fin_arriba=fin_ar,
