@@ -1,0 +1,66 @@
+{
+ "1_formato": {
+  "valor": "1080x1920 30/1 h264 yuv420p aac 48000Hz 2ch",
+  "ok": true
+ },
+ "1_duracion": {
+  "valor": "805 frames = 26.833s (esperado 26.837s)",
+  "ok": true
+ },
+ "2_sin_barras_negras": {
+  "valor": "luma media mínima de filas/columnas de borde = 13.2",
+  "ok": true
+ },
+ "2_sin_separador": {
+  "valor": "desv. estándar fila 921 = 52.1 (no es una línea uniforme)",
+  "ok": true
+ },
+ "3_congelado": {
+  "valor": "máx diff frames 0..136 = 0.026; mín diff en los 10 frames desde 137 = 8.261",
+  "ok": true
+ },
+ "4_T_DESCONGELA": {
+  "valor": "descongela en frame 137 = 4.567s; fin acústico 3.30s + 1.27 = 4.570s; voz empieza en 0.05s",
+  "ok": true
+ },
+ "5_cuadro_posicion": {
+  "valor": "caja x 25–1047, y 681–905",
+  "ok": true
+ },
+ "5_cuadro_presente_ausente": {
+  "valor": "frame 136: 76% blanco en la caja; frame 137: 0%",
+  "ok": true
+ },
+ "5_texto": {
+  "valor": "2 líneas, centro x 536 (536), línea más ancha 942px",
+  "ok": true
+ },
+ "5_ocr": {
+  "valor": "OCR «Por qué LIMPIAR te hace más PROSPERO?» vs «Por qué LIMPIAR te hace más PRÓSPERO?» (Tesseract no lee acentos en mayúscula; se comparan sin ellos)",
+  "ok": true
+ },
+ "5_pixeles_vs_frase_aprobada": {
+  "valor": "diferencia media vs PNG de la frase aprobada (con acentos) = 0.27/255",
+  "ok": true
+ },
+ "6_loudness": {
+  "valor": "integrado -14.0 LUFS (ffmpeg) / -14.1 (pyloudnorm); true peak -1.5 dBTP",
+  "ok": true
+ },
+ "6_tramos": {
+  "valor": "Guille -14.3 LUFS, arriba -14.0 LUFS, diferencia 0.27 LU",
+  "ok": true
+ },
+ "6_transcripcion_tramos": {
+  "valor": "antes: «¿Ya vieron este video?  Está buenísimo» | después: «te voy a decir por qué hay una conexión entre la prosperidad y la limpieza  una persona qu…yo lo hice, voy a limpiarlo, no evadirlo»",
+  "ok": true
+ },
+ "7_cara_guille": {
+  "valor": "centro x 46.1%, y 30.2% (302px), ancho 256px (n=54)",
+  "ok": true
+ },
+ "8_sin_extras": {
+  "valor": "sin música/SFX/zoom/transiciones/textos extra: el filtro solo hace trim, escala fija, recorte fijo, tpad, vstack y overlay del cuadro",
+  "ok": true
+ }
+}

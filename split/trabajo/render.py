@@ -7,7 +7,8 @@ P = json.load(open(sys.argv[1])); D = os.path.dirname(os.path.abspath(sys.argv[1
 ab, ar = P["abajo"], P["arriba"]
 N = round(P["T_DESCONGELA"]*FPS)                 # frames congelados
 dur_ar = P["fin_arriba"] - ar["inicio"]          # tramo usado de arriba (incluye +0.11)
-NT = round((P["T_DESCONGELA"] + dur_ar)*FPS)     # frames totales
+# frames 0..N-1 muestran el 1er frame de arriba (congelado); en N ya corre el clip (frame 1 del tramo)
+NT = round((P["T_DESCONGELA"] + dur_ar)*FPS)     # frames totales = T_DESCONGELA + tramo (+0.11 ya incluido)
 T = NT / FPS
 png = os.path.join(D, "cuadro.png"); info = cuadro(P["frase"], png)
 
@@ -17,7 +18,7 @@ def vfilt():
             f"scale={cb['sw']}:{cb['sh']}:flags=lanczos,crop=1080:998:{cb['x']}:{cb['y']},setsar=1[b];"
             f"[1:v]trim=start={ar['inicio']},setpts=PTS-STARTPTS,fps={FPS},"
             f"scale={ca['sw']}:{ca['sh']}:flags=lanczos,crop=1080:922:{ca['x']}:{ca['y']},setsar=1,"
-            f"tpad=start={N}:start_mode=clone[a];"
+            f"tpad=start={N-1}:start_mode=clone[a];"
             f"[a][b]vstack=inputs=2[s];[s][2:v]overlay=0:0:enable='lt(n,{N})',"
             f"trim=end_frame={NT},format=yuv420p[v]")
 
@@ -38,7 +39,7 @@ def leer(f, t0, d):
     a,_ = sf.read(tmp); os.remove(tmp); return a
 T_D = N / FPS
 g = leer(ab["file"], ab["inicio"], T_D)
-u = leer(ar["file"], ar["inicio"], T - T_D)
+u = leer(ar["file"], ar["inicio"] + 1/FPS, T - T_D)   # el audio de arriba sigue al video (frame 1 en N)
 g = np.pad(g, ((0, max(0, round(T_D*SR)-len(g))), (0,0)))[:round(T_D*SR)]
 u = np.pad(u, ((0, max(0, round((T-T_D)*SR)-len(u))), (0,0)))[:round((T-T_D)*SR)]
 meter = pyln.Meter(SR); OBJ = P.get("lufs", -14.0)

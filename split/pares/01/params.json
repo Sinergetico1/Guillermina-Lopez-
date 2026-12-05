@@ -6,7 +6,7 @@
             "crop": {"sw": 1080, "sh": 1920, "x": 0, "y": 116}},
  "T_FIN_FRASE": 3.30,
  "T_DESCONGELA": 4.5667,
- "frase": "Por qué LIMPIAR te hace|más PRÓSPERO?",
+ "frase": "Por qué LIMPIAR te|hace más PRÓSPERO?",
  "fin_arriba": 22.27,
  "salida": "/home/user/Guillermina-Lopez-/split/salida/split_yokoi_limpieza.mp4"
 }

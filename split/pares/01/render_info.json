@@ -1,0 +1,18 @@
+{
+ "cuadro": {
+  "size": 80,
+  "baselines": [
+   774,
+   868
+  ],
+  "anchos": [
+   824,
+   951
+  ]
+ },
+ "N_congelado": 137,
+ "N_total": 805,
+ "LUFS_guille_orig": -27.743728790393146,
+ "LUFS_arriba_orig": -14.149441960047069,
+ "tp_premix": 0.9859180497130706
+}
