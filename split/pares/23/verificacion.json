@@ -1,0 +1,66 @@
+{
+ "1_formato": {
+  "valor": "1080x1920 30/1 h264 yuv420p aac 48000Hz 2ch",
+  "ok": true
+ },
+ "1_duracion": {
+  "valor": "1169 frames = 38.967s (esperado 38.983s)",
+  "ok": true
+ },
+ "2_sin_barras_negras": {
+  "valor": "luma máxima a lo largo del video de cada borde (arr: sup/inf/izq/der, abj: sup/inf/izq/der) = [161, 127, 173, 195, 183, 104, 124, 201]; mínimo en frames clave 76.7 (bajo 8 solo si el propio clip es oscuro en ese momento)",
+  "ok": true
+ },
+ "2_sin_separador": {
+  "valor": "desv. estándar fila 921 = 52.1 (no es una línea uniforme)",
+  "ok": true
+ },
+ "3_congelado": {
+  "valor": "máx diff frames 0..129 = 0.023; diff media en los 10 frames desde 130 = 2.899 (mín 0.040, máx 4.481; con fuentes de 25 fps 1 de cada 5 frames se repite)",
+  "ok": true
+ },
+ "4_T_DESCONGELA": {
+  "valor": "descongela en frame 130 = 4.333s; fin acústico 3.05s + 1.27 = 4.320s; voz empieza en 0.00s",
+  "ok": true
+ },
+ "5_cuadro_posicion": {
+  "valor": "caja x 26–1047, y 682–905",
+  "ok": true
+ },
+ "5_cuadro_presente_ausente": {
+  "valor": "frame 129: 76% blanco, dif. vs cuadro 0.3; frame 130: 0% blanco, dif. vs cuadro 132.8",
+  "ok": true
+ },
+ "5_texto": {
+  "valor": "2 líneas, centro x 534 (536), línea más ancha 918px",
+  "ok": true
+ },
+ "5_ocr": {
+  "valor": "OCR «Regálate un MES y todo puede CAMBIAR» vs «Regálate un MES y todo puede CAMBIAR»: similitud sin acentos 1.000 (Tesseract confunde acentos en mayúsculas; la exactitud letra por letra la da la comparación de píxeles)",
+  "ok": true
+ },
+ "5_pixeles_vs_frase_aprobada": {
+  "valor": "diferencia media vs PNG de la frase aprobada (con acentos) = 0.26/255",
+  "ok": true
+ },
+ "6_loudness": {
+  "valor": "integrado -14.0 LUFS (ffmpeg) / -14.0 (pyloudnorm); true peak -2.1 dBTP",
+  "ok": true
+ },
+ "6_tramos": {
+  "valor": "Guille -14.0 LUFS, arriba -14.0 LUFS, diferencia 0.02 LU",
+  "ok": true
+ },
+ "6_transcripcion_tramos": {
+  "valor": "antes: «¿Ya habían escuchado algo así? Me encantó.» | después: «Un mes, ya está, regálate un solo mes de actuar cada día como si ya fueras la persona que …ón tuya que ya se te ha quedado pequeña.»",
+  "ok": true
+ },
+ "7_cara_guille": {
+  "valor": "centro x 50.6%, y 30.1% (300px), ancho 247px (n=78)",
+  "ok": true
+ },
+ "8_sin_extras": {
+  "valor": "sin música/SFX/zoom/transiciones/textos extra: el filtro solo hace trim, escala fija, recorte fijo, tpad, vstack y overlay del cuadro",
+  "ok": true
+ }
+}
