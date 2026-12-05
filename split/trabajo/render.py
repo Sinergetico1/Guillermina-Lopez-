@@ -44,38 +44,37 @@ g = np.pad(g, ((0, max(0, round(T_D*SR)-len(g))), (0,0)))[:round(T_D*SR)]
 u = np.pad(u, ((0, max(0, round((T-T_D)*SR)-len(u))), (0,0)))[:round((T-T_D)*SR)]
 meter = pyln.Meter(SR); OBJ = P.get("lufs", -14.0)
 lg, lu = meter.integrated_loudness(g), meter.integrated_loudness(u)
-g *= 10**((OBJ-lg)/20); u *= 10**((OBJ-lu)/20)
-f = int(0.010*SR)                                   # micro-fundido de 10 ms en el corte
-g[-f:] *= np.linspace(1, 0, f)[:, None]; u[:f] *= np.linspace(0, 1, f)[:, None]
-mix = np.concatenate([g, u])
-# true peak (sobremuestreo x4). Limitador de picos con anticipación: la ganancia por muestra es el mínimo
-# requerido en una ventana de ±2k muestras, suavizado con media de k: así nunca supera lo requerido.
 from scipy.signal import resample_poly
 from scipy.ndimage import minimum_filter1d, uniform_filter1d
 def tp_db(x): return 20*np.log10(np.abs(resample_poly(x, 4, 1, axis=0)).max()+1e-12)
-tp = tp_db(mix)
-def limitar(mix, objetivo_tp):
+def limitar(x, objetivo_tp):
+    # limitador con anticipación: ganancia = mínimo requerido en ±2k muestras, suavizado con media de k
     for _ in range(4):
-        if tp_db(mix) <= objetivo_tp: break
+        if tp_db(x) <= objetivo_tp: break
         thr = 10**(objetivo_tp/20)
-        env = np.abs(resample_poly(mix, 4, 1, axis=0)).max(1)[:len(mix)*4].reshape(-1, 4).max(1)
+        env = np.abs(resample_poly(x, 4, 1, axis=0)).max(1)[:len(x)*4].reshape(-1, 4).max(1)
         req = np.minimum(1, thr/np.maximum(env, 1e-9)); k = int(0.005*SR)
-        gain = uniform_filter1d(minimum_filter1d(req, 2*k+1), k+1)
-        mix = mix * gain[:, None]; objetivo_tp -= 0.2
-    return mix
-# alternar: llevar la mezcla a -14 LUFS y limitar picos a -2 dBTP, hasta que ambas cosas se cumplan
-for _ in range(6):
-    mix = limitar(mix, -2.0)
-    li = meter.integrated_loudness(mix)
-    if abs(li - OBJ) <= 0.15: break
-    mix *= 10**((OBJ - li)/20)
-mix = limitar(mix, -2.0)
+        x = x * uniform_filter1d(minimum_filter1d(req, 2*k+1), k+1)[:, None]; objetivo_tp -= 0.2
+    return x
+def normalizar(x):
+    # cada tramo por separado: a -14 LUFS y picos <= -2 dBTP (alternando hasta que ambas se cumplan)
+    x = x * 10**((OBJ - meter.integrated_loudness(x))/20)
+    for _ in range(6):
+        x = limitar(x, -2.0); li = meter.integrated_loudness(x)
+        if abs(li - OBJ) <= 0.1: break
+        x = x * 10**((OBJ - li)/20)
+    return limitar(x, -2.0)
+tp = max(tp_db(g*10**((OBJ-lg)/20)), tp_db(u*10**((OBJ-lu)/20)))
+g = normalizar(g); u = normalizar(u)
+f = int(0.010*SR)                                   # micro-fundido de 10 ms en el corte
+g[-f:] *= np.linspace(1, 0, f)[:, None]; u[:f] *= np.linspace(0, 1, f)[:, None]
+mix = np.concatenate([g, u])
 wav = os.path.join(D, "audio.wav"); sf.write(wav, mix, SR, subtype="FLOAT")
 out = P["salida"]
 subprocess.run(["ffmpeg","-v","error","-y",*inputs,"-i",wav,"-filter_complex",vfilt(),
                 "-map","[v]","-map","3:a","-r",str(FPS),"-c:v","libx264","-crf","18","-preset","medium",
                 "-pix_fmt","yuv420p","-c:a","aac","-b:a","192k","-ar","48000","-ac","2",
                 "-t",f"{T:.6f}","-movflags","+faststart",out], check=True)
-json.dump(dict(cuadro=info, N_congelado=N, N_total=NT, LUFS_guille_orig=lg, LUFS_arriba_orig=lu, tp_premix=tp, tp_final=tp_db(mix)),
+json.dump(dict(cuadro=info, N_congelado=N, N_total=NT, LUFS_guille_orig=lg, LUFS_arriba_orig=lu, tp_premix=tp, tp_final=tp_db(mix), LUFS_final=meter.integrated_loudness(mix)),
           open(os.path.join(D, "render_info.json"), "w"), indent=1)
 print("ok", out)

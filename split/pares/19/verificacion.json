@@ -1,0 +1,66 @@
+{
+ "1_formato": {
+  "valor": "1080x1920 30/1 h264 yuv420p aac 48000Hz 2ch",
+  "ok": true
+ },
+ "1_duracion": {
+  "valor": "987 frames = 32.900s (esperado 32.897s)",
+  "ok": true
+ },
+ "2_sin_barras_negras": {
+  "valor": "luma máxima a lo largo del video de cada borde (arr: sup/inf/izq/der, abj: sup/inf/izq/der) = [166, 132, 192, 168, 195, 107, 122, 69]; mínimo en frames clave 68.4 (bajo 8 solo si el propio clip es oscuro en ese momento)",
+  "ok": true
+ },
+ "2_sin_separador": {
+  "valor": "desv. estándar fila 921 = 42.3 (no es una línea uniforme)",
+  "ok": true
+ },
+ "3_congelado": {
+  "valor": "máx diff frames 0..142 = 0.022; diff media en los 10 frames desde 143 = 2.525 (mín 0.015, máx 4.085; con fuentes de 25 fps 1 de cada 5 frames se repite)",
+  "ok": true
+ },
+ "4_T_DESCONGELA": {
+  "valor": "descongela en frame 143 = 4.767s; fin acústico 3.50s + 1.27 = 4.770s; voz empieza en 0.00s",
+  "ok": true
+ },
+ "5_cuadro_posicion": {
+  "valor": "caja x 26–1047, y 682–905",
+  "ok": true
+ },
+ "5_cuadro_presente_ausente": {
+  "valor": "frame 142: 79% blanco, dif. vs cuadro 0.2; frame 143: 0% blanco, dif. vs cuadro 122.1",
+  "ok": true
+ },
+ "5_texto": {
+  "valor": "2 líneas, centro x 538 (536), línea más ancha 818px",
+  "ok": true
+ },
+ "5_ocr": {
+  "valor": "OCR «El que MENOS sabe se cree EXPERTO» vs «El que MENOS sabe se cree EXPERTO»: similitud sin acentos 1.000 (Tesseract confunde acentos en mayúsculas; la exactitud letra por letra la da la comparación de píxeles)",
+  "ok": true
+ },
+ "5_pixeles_vs_frase_aprobada": {
+  "valor": "diferencia media vs PNG de la frase aprobada (con acentos) = 0.24/255",
+  "ok": true
+ },
+ "6_loudness": {
+  "valor": "integrado -14.0 LUFS (ffmpeg) / -14.0 (pyloudnorm); true peak -1.8 dBTP",
+  "ok": true
+ },
+ "6_tramos": {
+  "valor": "Guille -15.1 LUFS, arriba -13.9 LUFS, diferencia 1.22 LU",
+  "ok": false
+ },
+ "6_transcripcion_tramos": {
+  "valor": "antes: «Ya conocían esta información, está buenísima.» | después: «Hay personas que creen saberlo todo y son precisamente las que menos saben.  Y esto tiene … ni imaginar el tamaño de lo que ignora.»",
+  "ok": true
+ },
+ "7_cara_guille": {
+  "valor": "centro x 50.7%, y 30.3% (302px), ancho 265px (n=66)",
+  "ok": true
+ },
+ "8_sin_extras": {
+  "valor": "sin música/SFX/zoom/transiciones/textos extra: el filtro solo hace trim, escala fija, recorte fijo, tpad, vstack y overlay del cuadro",
+  "ok": true
+ }
+}
