@@ -53,15 +53,23 @@ mix = np.concatenate([g, u])
 from scipy.signal import resample_poly
 from scipy.ndimage import minimum_filter1d, uniform_filter1d
 def tp_db(x): return 20*np.log10(np.abs(resample_poly(x, 4, 1, axis=0)).max()+1e-12)
-tp = tp_db(mix); objetivo_tp = -2.0
-for _ in range(4):
-    if tp_db(mix) <= objetivo_tp: break
-    thr = 10**(objetivo_tp/20)
-    env = np.abs(resample_poly(mix, 4, 1, axis=0)).max(1)[:len(mix)*4].reshape(-1, 4).max(1)
-    req = np.minimum(1, thr/np.maximum(env, 1e-9)); k = int(0.005*SR)
-    gain = uniform_filter1d(minimum_filter1d(req, 2*k+1), k+1)
-    mix = mix * np.minimum(gain, req[:len(gain)] if False else gain)[:, None]
-    objetivo_tp -= 0.2
+tp = tp_db(mix)
+def limitar(mix, objetivo_tp):
+    for _ in range(4):
+        if tp_db(mix) <= objetivo_tp: break
+        thr = 10**(objetivo_tp/20)
+        env = np.abs(resample_poly(mix, 4, 1, axis=0)).max(1)[:len(mix)*4].reshape(-1, 4).max(1)
+        req = np.minimum(1, thr/np.maximum(env, 1e-9)); k = int(0.005*SR)
+        gain = uniform_filter1d(minimum_filter1d(req, 2*k+1), k+1)
+        mix = mix * gain[:, None]; objetivo_tp -= 0.2
+    return mix
+# alternar: llevar la mezcla a -14 LUFS y limitar picos a -2 dBTP, hasta que ambas cosas se cumplan
+for _ in range(6):
+    mix = limitar(mix, -2.0)
+    li = meter.integrated_loudness(mix)
+    if abs(li - OBJ) <= 0.15: break
+    mix *= 10**((OBJ - li)/20)
+mix = limitar(mix, -2.0)
 wav = os.path.join(D, "audio.wav"); sf.write(wav, mix, SR, subtype="FLOAT")
 out = P["salida"]
 subprocess.run(["ffmpeg","-v","error","-y",*inputs,"-i",wav,"-filter_complex",vfilt(),

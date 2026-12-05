@@ -1,0 +1,66 @@
+{
+ "1_formato": {
+  "valor": "1080x1920 30/1 h264 yuv420p aac 48000Hz 2ch",
+  "ok": true
+ },
+ "1_duracion": {
+  "valor": "1210 frames = 40.333s (esperado 40.323s)",
+  "ok": true
+ },
+ "2_sin_barras_negras": {
+  "valor": "luma máxima a lo largo del video de cada borde (arr: sup/inf/izq/der, abj: sup/inf/izq/der) = [254, 253, 255, 243, 202, 55, 123, 125]; mínimo en frames clave 43.9 (bajo 8 solo si el propio clip es oscuro en ese momento)",
+  "ok": true
+ },
+ "2_sin_separador": {
+  "valor": "desv. estándar fila 921 = 37.9 (no es una línea uniforme)",
+  "ok": true
+ },
+ "3_congelado": {
+  "valor": "máx diff frames 0..132 = 0.033; diff media en los 10 frames desde 133 = 1.989 (mín 0.036, máx 3.866; con fuentes de 25 fps 1 de cada 5 frames se repite)",
+  "ok": true
+ },
+ "4_T_DESCONGELA": {
+  "valor": "descongela en frame 133 = 4.433s; fin acústico 3.15s + 1.27 = 4.420s; voz empieza en 0.00s",
+  "ok": true
+ },
+ "5_cuadro_posicion": {
+  "valor": "caja x 26–1047, y 682–905",
+  "ok": true
+ },
+ "5_cuadro_presente_ausente": {
+  "valor": "frame 132: 80% blanco, dif. vs cuadro 0.2; frame 133: 0% blanco, dif. vs cuadro 103.5",
+  "ok": true
+ },
+ "5_texto": {
+  "valor": "2 líneas, centro x 536 (536), línea más ancha 770px",
+  "ok": true
+ },
+ "5_ocr": {
+  "valor": "OCR «Cómo usar tu VOZ para VENDER más» vs «Cómo usar tu VOZ para VENDER más»: similitud sin acentos 1.000 (Tesseract confunde acentos en mayúsculas; la exactitud letra por letra la da la comparación de píxeles)",
+  "ok": true
+ },
+ "5_pixeles_vs_frase_aprobada": {
+  "valor": "diferencia media vs PNG de la frase aprobada (con acentos) = 0.23/255",
+  "ok": true
+ },
+ "6_loudness": {
+  "valor": "integrado -14.8 LUFS (ffmpeg) / -14.9 (pyloudnorm); true peak -2.4 dBTP",
+  "ok": false
+ },
+ "6_tramos": {
+  "valor": "Guille -14.8 LUFS, arriba -14.8 LUFS, diferencia 0.07 LU",
+  "ok": true
+ },
+ "6_transcripcion_tramos": {
+  "valor": "antes: «No saben cómo me impactó este vídeo.» | después: «Todo al final se deduce a una sola palabra, la negociación.  Dicen que la mejor negociació…to más alto para emocionar a la persona.»",
+  "ok": true
+ },
+ "7_cara_guille": {
+  "valor": "centro x 46.0%, y 33.7% (336px), ancho 241px (n=81)",
+  "ok": true
+ },
+ "8_sin_extras": {
+  "valor": "sin música/SFX/zoom/transiciones/textos extra: el filtro solo hace trim, escala fija, recorte fijo, tpad, vstack y overlay del cuadro",
+  "ok": true
+ }
+}
