@@ -1,0 +1,66 @@
+{
+ "1_formato": {
+  "valor": "1080x1920 30/1 h264 yuv420p aac 48000Hz 2ch",
+  "ok": true
+ },
+ "1_duracion": {
+  "valor": "1527 frames = 50.900s (esperado 50.903s)",
+  "ok": true
+ },
+ "2_sin_barras_negras": {
+  "valor": "luma máxima a lo largo del video de cada borde (arr: sup/inf/izq/der, abj: sup/inf/izq/der) = [138, 117, 121, 153, 163, 140, 168, 107]; mínimo en frames clave 103.0 (bajo 8 solo si el propio clip es oscuro en ese momento)",
+  "ok": true
+ },
+ "2_sin_separador": {
+  "valor": "desv. estándar fila 921 = 57.5 (no es una línea uniforme)",
+  "ok": true
+ },
+ "3_congelado": {
+  "valor": "máx diff frames 0..177 = 0.020; diff media en los 10 frames desde 178 = 2.016 (mín 0.111, máx 2.927; con fuentes de 25 fps 1 de cada 5 frames se repite)",
+  "ok": true
+ },
+ "4_T_DESCONGELA": {
+  "valor": "descongela en frame 178 = 5.933s; fin acústico 4.65s + 1.27 = 5.920s; voz empieza en 0.00s",
+  "ok": true
+ },
+ "5_cuadro_posicion": {
+  "valor": "caja x 26–1047, y 682–905",
+  "ok": true
+ },
+ "5_cuadro_presente_ausente": {
+  "valor": "frame 177: 78% blanco, dif. vs cuadro 0.3; frame 178: 0% blanco, dif. vs cuadro 135.1",
+  "ok": true
+ },
+ "5_texto": {
+  "valor": "2 líneas, centro x 536 (536), línea más ancha 857px",
+  "ok": true
+ },
+ "5_ocr": {
+  "valor": "OCR «Solo necesitas estos 3 tipos de AMIGOS» vs «Solo necesitas estos 3 tipos de AMIGOS»: similitud sin acentos 1.000 (Tesseract confunde acentos en mayúsculas; la exactitud letra por letra la da la comparación de píxeles)",
+  "ok": true
+ },
+ "5_pixeles_vs_frase_aprobada": {
+  "valor": "diferencia media vs PNG de la frase aprobada (con acentos) = 0.32/255",
+  "ok": true
+ },
+ "6_loudness": {
+  "valor": "integrado -14.1 LUFS (ffmpeg) / -14.1 (pyloudnorm); true peak -1.3 dBTP",
+  "ok": true
+ },
+ "6_tramos": {
+  "valor": "Guille -14.4 LUFS, arriba -14.1 LUFS, diferencia 0.25 LU",
+  "ok": true
+ },
+ "6_transcripcion_tramos": {
+  "valor": "antes: «Ya vieron este mensaje, me llevó directo al corazón.» | después: «Sólo necesitas estos tres tipos de amigos para conseguir lo que quieras en esta vida,  el …ico que se atreve a decírtelo a la cara.»",
+  "ok": true
+ },
+ "7_cara_guille": {
+  "valor": "centro x 50.4%, y 29.9% (298px), ancho 228px (n=102)",
+  "ok": true
+ },
+ "8_sin_extras": {
+  "valor": "sin música/SFX/zoom/transiciones/textos extra: el filtro solo hace trim, escala fija, recorte fijo, tpad, vstack y overlay del cuadro",
+  "ok": true
+ }
+}
