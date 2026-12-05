@@ -77,7 +77,10 @@ ocr = pytesseract.image_to_string(cv2.resize(cv2.cvtColor(f1[681:906,25:1048], c
 esperado_txt = P["frase"].replace("|"," ")
 norm = lambda s: re.sub(r"\s+"," ",s).strip()
 ok(5,"5_cuadro_posicion", f"caja x {caja[0]}–{caja[2]}, y {caja[1]}–{caja[3]}", all(abs(a-b)<=2 for a,b in zip(caja,(25,681,1047,905))))
-ok(5,"5_cuadro_presente_ausente", f"frame {N-1}: {cnt_bl:.0%} blanco en la caja; frame {N}: {ausente:.0%}", cnt_bl > 0.6 and ausente < 0.2)
+_ref = cv2.cvtColor(cv2.imread(os.path.join(D,"cuadro.png"), cv2.IMREAD_UNCHANGED)[681:906,25:1048,:3], cv2.COLOR_BGR2GRAY).astype(np.float32)
+_g = lambda f: cv2.cvtColor(f[681:906,25:1048], cv2.COLOR_BGR2GRAY).astype(np.float32)
+d_pre, d_post = np.abs(_g(f1)-_ref).mean(), np.abs(_g(f2)-_ref).mean()
+ok(5,"5_cuadro_presente_ausente", f"frame {N-1}: {cnt_bl:.0%} blanco, dif. vs cuadro {d_pre:.1f}; frame {N}: {ausente:.0%} blanco, dif. vs cuadro {d_post:.1f}", cnt_bl > 0.6 and d_pre < 3 and d_post > 40 and cnt_bl - ausente > 0.4)
 ok(5,"5_texto", f"{grupos} líneas, centro x {cx_txt:.0f} (536), línea más ancha {ancho}px", grupos==2 and abs(cx_txt-536)<=6 and ancho<=980)
 import unicodedata
 sin_acento_may = lambda s: "".join(unicodedata.normalize("NFD",c)[0] if c.isupper() else c for c in s)

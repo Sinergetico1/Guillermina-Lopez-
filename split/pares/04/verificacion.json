@@ -1,0 +1,66 @@
+{
+ "1_formato": {
+  "valor": "1080x1920 30/1 h264 yuv420p aac 48000Hz 2ch",
+  "ok": true
+ },
+ "1_duracion": {
+  "valor": "784 frames = 26.133s (esperado 26.143s)",
+  "ok": true
+ },
+ "2_sin_barras_negras": {
+  "valor": "luma media mínima de filas/columnas de borde = 26.1",
+  "ok": true
+ },
+ "2_sin_separador": {
+  "valor": "desv. estándar fila 921 = 34.3 (no es una línea uniforme)",
+  "ok": true
+ },
+ "3_congelado": {
+  "valor": "máx diff frames 0..153 = 0.018; diff media en los 10 frames desde 154 = 0.397 (mín 0.122, máx 0.551; con fuentes de 25 fps 1 de cada 5 frames se repite)",
+  "ok": true
+ },
+ "4_T_DESCONGELA": {
+  "valor": "descongela en frame 154 = 5.133s; fin acústico 3.85s + 1.27 = 5.120s; voz empieza en 0.00s",
+  "ok": true
+ },
+ "5_cuadro_posicion": {
+  "valor": "caja x 26–1047, y 682–905",
+  "ok": true
+ },
+ "5_cuadro_presente_ausente": {
+  "valor": "frame 153: 77% blanco en la caja; frame 154: 24%",
+  "ok": false
+ },
+ "5_texto": {
+  "valor": "2 líneas, centro x 538 (536), línea más ancha 902px",
+  "ok": true
+ },
+ "5_ocr": {
+  "valor": "OCR «Lideras para BRILLAR o para ILUMINAR?» vs «Lideras para BRILLAR o para ILUMINAR?» (Tesseract no lee acentos en mayúscula; se comparan sin ellos)",
+  "ok": true
+ },
+ "5_pixeles_vs_frase_aprobada": {
+  "valor": "diferencia media vs PNG de la frase aprobada (con acentos) = 0.24/255",
+  "ok": true
+ },
+ "6_loudness": {
+  "valor": "integrado -14.2 LUFS (ffmpeg) / -14.2 (pyloudnorm); true peak -1.4 dBTP",
+  "ok": true
+ },
+ "6_tramos": {
+  "valor": "Guille -14.2 LUFS, arriba -14.1 LUFS, diferencia 0.13 LU",
+  "ok": true
+ },
+ "6_transcripcion_tramos": {
+  "valor": "antes: «no saben lo mucho que me hizo pensar este vídeo» | después: «Recordemos la gran diferencia, la arrogancia es la propia de aquella persona que quiere  s…í no hay arrogancia, hay reconocimiento.»",
+  "ok": true
+ },
+ "7_cara_guille": {
+  "valor": "centro x 51.7%, y 32.5% (324px), ancho 316px (n=50)",
+  "ok": true
+ },
+ "8_sin_extras": {
+  "valor": "sin música/SFX/zoom/transiciones/textos extra: el filtro solo hace trim, escala fija, recorte fijo, tpad, vstack y overlay del cuadro",
+  "ok": true
+ }
+}
