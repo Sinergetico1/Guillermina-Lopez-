@@ -8,15 +8,15 @@
   "ok": true
  },
  "2_sin_barras_negras": {
-  "valor": "luma máxima a lo largo del video de cada borde (arr: sup/inf/izq/der, abj: sup/inf/izq/der) = [217, 175, 253, 114, 200, 115, 193, 134]; mínimo en frames clave 90.8 (bajo 8 solo si el propio clip es oscuro en ese momento)",
+  "valor": "luma máxima a lo largo del video de cada borde (arr: sup/inf/izq/der, abj: sup/inf/izq/der) = [217, 175, 253, 114, 161, 141, 189, 129]; mínimo en frames clave 90.8 (bajo 8 solo si el propio clip es oscuro en ese momento)",
   "ok": true
  },
  "2_sin_separador": {
-  "valor": "desv. estándar fila 921 = 60.0 (no es una línea uniforme)",
+  "valor": "desv. estándar fila 921 = 60.4 (no es una línea uniforme)",
   "ok": true
  },
  "3_congelado": {
-  "valor": "máx diff frames 0..135 = 0.021; diff media en los 10 frames desde 136 = 4.510 (mín 0.010, máx 6.028; con fuentes de 25 fps 1 de cada 5 frames se repite)",
+  "valor": "máx diff frames 0..135 = 0.021; diff media en los 10 frames desde 136 = 4.510 (mín 0.009, máx 6.027; con fuentes de 25 fps 1 de cada 5 frames se repite)",
   "ok": true
  },
  "4_T_DESCONGELA": {
@@ -48,7 +48,7 @@
   "ok": true
  },
  "6_tramos": {
-  "valor": "Guille -14.5 LUFS, arriba -14.0 LUFS, diferencia 0.55 LU",
+  "valor": "Guille -14.0 LUFS, arriba -14.0 LUFS, diferencia 0.02 LU",
   "ok": true
  },
  "6_transcripcion_tramos": {
@@ -56,7 +56,7 @@
   "ok": true
  },
  "7_cara_guille": {
-  "valor": "centro x 52.9%, y 37.7% (376px), ancho 288px (n=73)",
+  "valor": "centro x 53.1%, y 30.7% (307px), ancho 286px (n=66)",
   "ok": false
  },
  "8_sin_extras": {

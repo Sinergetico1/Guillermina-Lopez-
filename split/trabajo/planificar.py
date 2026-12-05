@@ -3,6 +3,7 @@ uso: python planificar.py plan.json lote.json DIR_TRANS DIR_PARES DIR_SALIDA"""
 import sys, json, glob, os, re, subprocess, tempfile, unicodedata, numpy as np, soundfile as sf, cv2
 from analizar import caras
 FPS = 30
+TOL = float(os.environ.get("TOL_CARA", "0.04"))   # tolerancia del centro de la cara al planear el recorte de abajo
 plan, lote, dtr, dpares, dsal = sys.argv[1:6]
 solo = set(sys.argv[6:])   # ids opcionales: regenerar solo esos pares
 L = json.load(open(lote))
@@ -53,7 +54,7 @@ def crop_abajo(a):
     while True:
         sw, sh = round(a["W"]*s/2)*2, round(a["H"]*s/2)*2
         x = int(np.clip(round(cx*s - 0.47*1080), 0, sw-1080)); y = int(np.clip(round(cy*s - 300), 0, sh-998))
-        if abs(cx*s - x - 0.47*1080) <= 0.04*1080 and abs(cy*s - y - 300) <= 0.04*998 or s > 1.6: break
+        if abs(cx*s - x - 0.47*1080) <= TOL*1080 and abs(cy*s - y - 300) <= TOL*998 or s > 1.6: break
         s += 0.01
     return dict(sw=sw, sh=sh, x=x, y=y, escala=round(s,3), cara_ancho=round(a["w"]*s), cara_px=[round(cx*s-x), round(cy*s-y)])
 
