@@ -4,31 +4,31 @@
   "ok": true
  },
  "1_duracion": {
-  "valor": "1286 frames = 42.867s (esperado 42.863s)",
+  "valor": "1285 frames = 42.833s (esperado 42.830s)",
   "ok": true
  },
  "2_sin_barras_negras": {
-  "valor": "luma máxima a lo largo del video de cada borde (arr: sup/inf/izq/der, abj: sup/inf/izq/der) = [252, 252, 253, 252, 216, 139, 118, 121]; mínimo en frames clave 25.5 (bajo 8 solo si el propio clip es oscuro en ese momento)",
+  "valor": "luma máxima a lo largo del video de cada borde (arr: sup/inf/izq/der, abj: sup/inf/izq/der) = [255, 253, 255, 255, 218, 138, 119, 124]; mínimo en frames clave 25.5 (bajo 8 solo si el propio clip es oscuro en ese momento)",
   "ok": true
  },
  "2_sin_separador": {
-  "valor": "desv. estándar fila 921 = 78.5 (no es una línea uniforme)",
+  "valor": "desv. estándar fila 921 = 78.1 (no es una línea uniforme)",
   "ok": true
  },
  "3_congelado": {
-  "valor": "máx diff frames 0..141 = 0.017; diff media en los 10 frames desde 142 = 33.487 (mín 0.004, máx 154.273; con fuentes de 25 fps 1 de cada 5 frames se repite)",
+  "valor": "máx diff frames 0..141 = 0.017; diff media en los 10 frames desde 142 = 36.780 (mín 0.056, máx 154.270; con fuentes de 25 fps 1 de cada 5 frames se repite)",
   "ok": true
  },
  "4_T_DESCONGELA": {
-  "valor": "descongela en frame 143 = 4.767s; fin acústico 3.45s + 1.27 = 4.720s; voz empieza en 0.00s",
-  "ok": false
+  "valor": "descongela en frame 142 = 4.733s; fin acústico 3.45s + 1.27 = 4.720s; voz empieza en 0.00s",
+  "ok": true
  },
  "5_cuadro_posicion": {
   "valor": "caja x 27–1047, y 682–904",
   "ok": true
  },
  "5_cuadro_presente_ausente": {
-  "valor": "frame 141: 78% blanco, dif. vs cuadro 0.2; frame 142: 1% blanco, dif. vs cuadro 141.1",
+  "valor": "frame 141: 78% blanco, dif. vs cuadro 0.2; frame 142: 1% blanco, dif. vs cuadro 140.8",
   "ok": true
  },
  "5_texto": {
@@ -44,7 +44,7 @@
   "ok": true
  },
  "6_loudness": {
-  "valor": "integrado -14.0 LUFS (ffmpeg) / -14.1 (pyloudnorm); true peak -1.9 dBTP",
+  "valor": "integrado -14.0 LUFS (ffmpeg) / -14.0 (pyloudnorm); true peak -1.9 dBTP",
   "ok": true
  },
  "6_tramos": {
@@ -52,11 +52,11 @@
   "ok": true
  },
  "6_transcripcion_tramos": {
-  "valor": "antes: «Me acabo de encontrar con algo que tienen que ver.» | después: «Y el más poderoso de mis cierres que ha cambiado muchas veces  y que se usa mucho en trans…je venir  y la gente levanta la guardia.»",
+  "valor": "antes: «Me acabo de encontrar con algo que tienen que ver.» | después: «Y el más poderoso de mis cierres que ha cambiado muchas veces  y que se usa mucho en trans…eje venir y la gente levanta la guardia.»",
   "ok": true
  },
  "7_cara_guille": {
-  "valor": "centro x 46.0%, y 33.6% (335px), ancho 330px (n=85)",
+  "valor": "centro x 45.5%, y 34.1% (340px), ancho 329px (n=85)",
   "ok": true
  },
  "8_sin_extras": {
